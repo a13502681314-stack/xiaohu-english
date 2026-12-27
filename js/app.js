@@ -227,6 +227,7 @@ class SpellPointReadApp {
     this.dom.practiceSection.hidden = isStudy;
     this.dom.btnUnitAutoplay.hidden = !isStudy;
     this.dom.btnDisclosure.hidden = !isStudy;
+    window.dispatchEvent(new CustomEvent('spell:modechange', { detail: { mode } }));
     if (isStudy) window.scrollTo(0, this.studyScrollY); // 回到刚才那张卡
 
     if (!isStudy) {
@@ -297,16 +298,15 @@ class SpellPointReadApp {
     article.innerHTML = `
       <header class="word-card__top">
         <div class="word-card__meta">
-          ${wordObj.page ? `<span class="meta-chip">${this.escapeHtml(wordObj.page)}</span>` : ''}
-          ${isChunked ? `<span class="meta-chip meta-chip--chunk">${wordObj.syllables.length} 个音节</span>` : `<span class="meta-chip meta-chip--compact">${wordObj.letterCount} 个字母</span>`}
-          <span class="fsm-pill" data-role="fsm-pill">${isRead ? '已点读' : '待点读'}</span>
+          <span class="fsm-pill" data-role="fsm-pill">${isRead ? '✓ 已听过' : '点一下跟读'}</span>
+          ${isChunked ? `<span class="meta-chip meta-chip--chunk">${wordObj.syllables.join(' · ')}</span>` : ''}
         </div>
         <div class="word-card__actions">
           <button type="button" class="icon-btn icon-btn--quiz" data-action="quiz" title="拼写小闯关" aria-label="练习 ${this.escapeHtml(wordObj.word)} 拼写">
-            拼写练
+            ✏️ 练拼写
           </button>
           <button type="button" class="speaker-btn" data-action="play-five-beat" title="点读" aria-label="播放 ${this.escapeHtml(wordObj.word)}">
-            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
               <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
               <path class="wave-1" d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
               <path class="wave-2" d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
@@ -323,13 +323,11 @@ class SpellPointReadApp {
       <div class="whole-word-bar" data-role="whole-word-bar">
         <span class="whole-word__text">${this.escapeHtml(wordObj.word)}</span>
         <span class="whole-word__ipa">${this.escapeHtml(wordObj.ipa)}</span>
-        ${isChunked ? `<span class="whole-word__syllables">${wordObj.syllables.map((s) => this.escapeHtml(s)).join(' · ')}</span>` : ''}
       </div>
 
       <div class="meaning-box" data-role="meaning-box">
         <div class="meaning-mask" data-role="meaning-mask" aria-hidden="true">
-          <span class="meaning-mask__dots"></span>
-          <span class="meaning-mask__hint">拼完字母与整词后揭晓词义</span>
+          <span class="meaning-mask__hint">🔊 听完发音揭晓中文</span>
         </div>
         <div class="meaning-content" data-role="meaning-content">
           <div class="meaning-main">
@@ -470,12 +468,12 @@ class SpellPointReadApp {
     const pill = card.querySelector('[data-role="fsm-pill"]');
     if (pill) {
       const labelMap = {
-        [FSM_STATES.IDLE]: this.progress.read.has(snapshot.cardId) ? '已点读' : '待点读',
-        [FSM_STATES.LETTER_BY_LETTER]: `拼读 [${snapshot.beatLabel || ''}]`,
-        [FSM_STATES.WHOLE_WORD_MERGE]: `合体 ${snapshot.beatLabel || ''}`,
+        [FSM_STATES.IDLE]: this.progress.read.has(snapshot.cardId) ? '✓ 已听过' : '点一下跟读',
+        [FSM_STATES.LETTER_BY_LETTER]: `拼读 ${snapshot.beatLabel || ''}`,
+        [FSM_STATES.WHOLE_WORD_MERGE]: `整词 ${snapshot.beatLabel || ''}`,
         [FSM_STATES.MEANING_REVEAL]: `释义 · ${snapshot.beatLabel || ''}`,
-        [FSM_STATES.COMPLETE]: '已点读 ✓',
-        [FSM_STATES.SCRUB_LETTER]: `单音 [${snapshot.beatLabel || ''}]`,
+        [FSM_STATES.COMPLETE]: '✓ 已听过',
+        [FSM_STATES.SCRUB_LETTER]: `单字母 ${snapshot.beatLabel || ''}`,
       };
       pill.textContent = labelMap[fsmState] || fsmState;
     }

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#f97316" />
+  <meta name="theme-color" content="#FAF7F0" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-title" content="小狐英语" />
@@ -14,65 +14,61 @@
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body data-disclosure-mode="delayed" data-view-mode="study">
+  <!-- 小狐陪练主视图 -->
   <section id="coach" hidden aria-label="小狐陪练"></section>
-  <!-- 顶部主控舱 -->
+
+  <!-- 课本点读 / 拼写闯关顶部精简控制栏 -->
   <header class="top-console">
     <div class="top-console__inner">
       <div class="brand-row">
         <div class="brand-block">
-          <span class="brand-mark" aria-hidden="true">5B</span>
-          <div>
-            <h1 class="brand-title">人教 PEP 三年级英语上册 · 单词点读</h1>
-            <p class="brand-caption">点一下单词：先拼字母 O N E，再读 one，最后看中文</p>
+          <span class="brand-mark" aria-hidden="true">🦊</span>
+          <div class="brand-copy">
+            <h1 class="brand-title" id="unit-title">课本单词点读</h1>
+            <p class="brand-caption">
+              <span class="unit-badge-pill" id="unit-badge">Unit 1</span>
+              <span id="unit-progress">已点读 0 / 0</span>
+              <span class="stat-pill stat-pill--loading" id="pool-status">语音准备中…</span>
+            </p>
           </div>
         </div>
 
         <div class="control-cluster">
           <div class="mode-switch" role="tablist" aria-label="学习模式切换">
-            <button type="button" class="mode-switch__btn is-active" id="btn-mode-study"><span class="label-full">点读记忆卡</span><span class="label-short">点读</span></button>
-            <button type="button" class="mode-switch__btn" id="btn-mode-practice"><span class="label-full">拼写小闯关</span><span class="label-short">闯关</span></button>
+            <button type="button" class="mode-switch__btn is-active" id="btn-mode-study"><span class="label-full">点读卡片</span><span class="label-short">点读</span></button>
+            <button type="button" class="mode-switch__btn" id="btn-mode-practice"><span class="label-full">拼写闯关</span><span class="label-short">闯关</span></button>
           </div>
 
-          <button type="button" class="tool-btn" id="btn-disclosure" data-mode="delayed">
-            <span class="dot-indicator is-guarded"></span><span class="label-full">先听音，再看中文</span><span class="label-short">先听音</span>
+          <button type="button" class="tool-btn" id="btn-disclosure" data-mode="delayed" title="切换中文显示方式">
+            <span class="dot-indicator is-guarded"></span><span class="label-full">先听音再看中文</span><span class="label-short">先听音</span>
           </button>
 
-          <button type="button" class="tool-btn" id="btn-unit-autoplay">
-            <span class="label-full">▶ 本单元连播</span><span class="label-short">▶ 连播</span>
+          <button type="button" class="tool-btn tool-btn--accent" id="btn-unit-autoplay">
+            <span class="label-full">▶ 单元连播</span><span class="label-short">▶ 连播</span>
           </button>
 
-          <button type="button" class="tool-btn tool-btn--ghost" id="btn-stop-all" title="停止播放">
+          <button type="button" class="tool-btn tool-btn--ghost" id="btn-stop-all" title="停止播放" hidden>
             ⏹ 停止
           </button>
 
-          <a class="tool-btn" href="/qr" id="btn-mobile-qr" style="text-decoration:none;">
-            📱 手机扫码
+          <button type="button" class="tool-btn tool-btn--ghost" id="btn-clear-progress" title="清空本单元记录">
+            重置
+          </button>
+
+          <a class="tool-btn tool-btn--ghost" href="/qr" id="btn-mobile-qr" style="text-decoration:none;">
+            扫码
           </a>
         </div>
       </div>
 
-      <!-- 数据驱动单元切换栏 -->
+      <!-- 单元胶囊横栏 -->
       <nav class="unit-tabs" id="unit-tabs" aria-label="教材单元列表"></nav>
     </div>
   </header>
 
-  <!-- 主内容区 -->
+  <!-- 主内容区（点读 / 闯关） -->
   <main class="workspace">
-    <section class="unit-banner" aria-live="polite">
-      <div class="unit-banner__left">
-        <span class="unit-badge-pill" id="unit-badge">STARTER</span>
-        <div>
-          <h2 class="unit-banner__title" id="unit-title">加载单元中...</h2>
-          <p class="unit-banner__sub" id="unit-subtitle"></p>
-        </div>
-      </div>
-      <div class="unit-banner__stats">
-        <span class="stat-pill stat-pill--loading" id="pool-status">声音加载中…</span>
-        <button type="button" id="go-coach" class="link-btn">🦊 小狐陪练</button>
-        <span class="stat-pill" id="unit-progress">已点读 0 / 0</span>
-        <button type="button" class="link-btn" id="btn-clear-progress">清空记录</button>
-      </div>
-    </section>
+    <p class="unit-subtitle-line" id="unit-subtitle" hidden></p>
 
     <!-- 视图 1：五拍单元单词点读网格 -->
     <section id="study-section" aria-label="单元单词卡片列表">
@@ -84,6 +80,26 @@
       <div class="practice-stage" id="practice-stage"></div>
     </section>
   </main>
+
+  <!-- 统一 App 级底部导航栏 -->
+  <nav class="app-tabbar" id="app-tabbar" aria-label="主导航">
+    <button type="button" class="app-tab is-active" data-nav="coach" id="go-coach">
+      <span class="app-tab__icon" aria-hidden="true">🦊</span>
+      <span class="app-tab__label">小狐陪练</span>
+    </button>
+    <button type="button" class="app-tab" data-nav="study">
+      <span class="app-tab__icon" aria-hidden="true">📖</span>
+      <span class="app-tab__label">课本点读</span>
+    </button>
+    <button type="button" class="app-tab" data-nav="practice">
+      <span class="app-tab__icon" aria-hidden="true">✏️</span>
+      <span class="app-tab__label">拼写闯关</span>
+    </button>
+    <button type="button" class="app-tab" data-nav="parent">
+      <span class="app-tab__icon" aria-hidden="true">📊</span>
+      <span class="app-tab__label">家长报告</span>
+    </button>
+  </nav>
 
   <!-- 播放时序面板，排查问题用：网址后加 ?debug 才显示 -->
   <aside class="telemetry-bar" id="telemetry-bar" aria-label="播放时序" hidden>

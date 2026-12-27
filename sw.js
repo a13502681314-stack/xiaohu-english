@@ -1,4 +1,4 @@
-const CACHE_NAME = 'xiaohu-english-v1';
+const CACHE_NAME = 'xiaohu-english-v2';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -37,7 +37,6 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
-  // 音频文件（带版本哈希）使用缓存优先，听过一次后弱网/断网也秒出声
   if (url.pathname.includes('/assets/audio/')) {
     event.respondWith(
       caches.open(CACHE_NAME).then((cache) =>
@@ -53,7 +52,6 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // 页面与脚本使用网络优先，断网自动回退缓存
   event.respondWith(
     fetch(req)
       .then((resp) => {

@@ -1,10 +1,10 @@
 {
   "unitId": "starter-showcase",
-  "order": 0,
-  "badge": "精选实测",
-  "title": "Starter · 短长词精选实测营",
-  "subtitle": "覆盖 O-N-E-one-一 等短词与 elephant / afternoon 多音节长词",
-  "theme": "#2563EB",
+  "order": 90,
+  "badge": "拓展",
+  "title": "Starter · 常用短长词精选",
+  "subtitle": "数字短词与多音节长词拼读拓展",
+  "theme": "#F97316",
   "words": [
     {
       "word": "one",
