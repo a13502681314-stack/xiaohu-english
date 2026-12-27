@@ -1,10 +1,13 @@
-const CACHE_NAME = 'xiaohu-english-v2';
+const CACHE_NAME = 'xiaohu-english-v3';
 const CORE_ASSETS = [
   './',
   './index.html',
   './manifest.webmanifest',
   './css/styles.css',
   './js/deck_data.js',
+  './js/trail_content.js',
+  './js/trail_art.js',
+  './js/trail.js',
   './js/coach.js',
   './js/app.js',
   './js/audio_engine.js',
@@ -26,7 +29,7 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => k.startsWith('xiaohu-english-') && k !== CACHE_NAME).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });

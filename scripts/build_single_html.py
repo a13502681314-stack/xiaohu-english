@@ -49,8 +49,10 @@ def render() -> str:
     app_js = strip_esm((ROOT / "js" / "app.js").read_text(encoding="utf-8"))
 
     html = (ROOT / "index.html").read_text(encoding="utf-8")
-    coach = (ROOT / "js/coach.js").read_text(encoding="utf-8")
-    html = html.replace('  <script src="js/coach.js"></script>\n', '')
+    coach = ""
+    for name in ("trail_content", "trail_art", "trail", "coach"):
+        coach += (ROOT / f"js/{name}.js").read_text(encoding="utf-8") + "\n"
+        html = html.replace(f'  <script src="js/{name}.js"></script>\n', '')
     # 隐藏单文件离线版里不需要的 /qr 服务器链接按钮
     css_extra = "\n#btn-mobile-qr { display: none !important; }\n"
     html = html.replace('<link rel="stylesheet" href="css/styles.css" />', f"<style>\n{css}\n{css_extra}</style>")

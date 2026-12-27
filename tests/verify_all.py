@@ -101,6 +101,11 @@ def card(page: Page, word: str) -> dict:
     )
 
 
+def select_starter(page: Page) -> None:
+    # 这些用例以 one 和 afternoon 为样本，正式首页已改为课内第一单元。
+    page.locator('[data-unit-id="starter-showcase"].unit-tab').click()
+
+
 def play_card(page: Page, word: str) -> None:
     page.locator(f'.word-card[data-word="{word}"] .speaker-btn').click()
 
@@ -133,6 +138,7 @@ def check_audio_files() -> str:
 
 def check_card_flow() -> str:
     with node_server() as (port, _), open_page(f"http://127.0.0.1:{port}/?debug") as page:
+        select_starter(page)
         page.screenshot(path=SHOT_DIR / "01_unit_overview.png")
 
         play_card(page, "one")
@@ -170,10 +176,11 @@ def check_card_flow() -> str:
             return page.inner_text("#unit-progress")
         verify(progress() == "已点读 2 / 10", f"进度不对：{progress()}")
         page.locator(".unit-tab").nth(1).click()
-        page.locator(".unit-tab").nth(0).click()
+        select_starter(page)
         verify(card(page, "one")["read"], "切换单元后已点读标记丢了")
         page.reload()
         page.wait_for_function(READY)
+        select_starter(page)
         verify(progress() == "已点读 2 / 10" and card(page, "one")["read"], "刷新后进度丢了")
         page.once("dialog", lambda d: d.accept())
         page.click("#btn-clear-progress")
@@ -197,6 +204,7 @@ def check_rapid_taps() -> str:
     rng = random.Random(20261223)
     words = ["one", "two", "three", "cat", "dog", "apple", "rabbit", "elephant", "afternoon", "grandfather"]
     with node_server() as (port, _), open_page(f"http://127.0.0.1:{port}/") as page:
+        select_starter(page)
         play_card(page, "one")
         page.evaluate(
             """() => { window.__maxSources = 0;
@@ -226,6 +234,7 @@ def check_rapid_taps() -> str:
 def check_quiz() -> str:
     with node_server() as (port, _), open_page(f"http://127.0.0.1:{port}/") as page:
         done = "() => document.querySelector('.quiz-card').dataset.quizCompleted === 'true'"
+        select_starter(page)
         page.click('.word-card[data-word="one"] [data-action="quiz"]')
         page.wait_for_selector('.quiz-card[data-quiz-word="one"]')
         verify(not page.is_visible("#btn-unit-autoplay") and not page.is_visible("#btn-disclosure"), "闯关时还露着点读用的按钮")
@@ -236,6 +245,7 @@ def check_quiz() -> str:
         verify(page.locator(".quiz-option-tile.is-wrong").count() == 1 and not page.evaluate(done), "点错字母没有提示")
         page.locator(".quiz-option-tile").filter(has_text="N").click()
         verify(page.evaluate(done), "补对字母后没有过关")
+        verify("这回补对" in page.inner_text(".feedback-win"), "试错后误记成一次答对")
 
         page.click('[data-submode="scramble"]')
         page.click('[data-quiz-idx="2"]')
@@ -245,6 +255,7 @@ def check_quiz() -> str:
 
         page.reload()
         page.wait_for_function(READY)
+        select_starter(page)
         page.click("#btn-mode-practice")
         verify(page.locator(".quiz-word-chip.is-solved").count() == 2, "刷新后闯关记录丢了")
     return "补字母、拼全词都能过关，点错有提示，记录刷新不丢"
@@ -270,7 +281,7 @@ def check_phone_layout() -> str:
                 app.practice.words.forEach((w, i) => {
                     app.practice.selectWordByIndex(i);
                     app.renderPracticeStage();
-                    if (document.querySelector('#btn-quiz-next').getBoundingClientRect().bottom > innerHeight) bad.push(`闯关 ${mode} ${w.word}`);
+                    if (document.querySelector('#btn-quiz-next').getBoundingClientRect().bottom > document.querySelector('.app-tabbar').getBoundingClientRect().top) bad.push(`闯关 ${mode} ${w.word}`);
                 });
             }
             if (document.documentElement.scrollWidth > innerWidth) bad.push(`${unit.badge} 出现横向滚动`);
@@ -280,17 +291,17 @@ def check_phone_layout() -> str:
     for width, height in ((360, 616), (390, 664)):
         with node_server() as (port, _), open_page(f"http://127.0.0.1:{port}/", width, height, phone=True) as page:
             page.screenshot(path=SHOT_DIR / f"05_phone_{width}_cards.png")
-            page.tap("#btn-mode-practice")
+            page.tap('[data-nav="practice"]')
             page.wait_for_timeout(200)
             page.screenshot(path=SHOT_DIR / f"06_phone_{width}_quiz.png")
             result = page.evaluate(measure)
             # 从下面的卡片去闯关再回来，停在原位；换单元从头看
-            page.tap("#btn-mode-study")
+            page.tap('[data-nav="study"]')
             page.evaluate("() => scrollTo(0, document.body.scrollHeight)")
             before = page.evaluate("() => scrollY")
-            page.tap("#btn-mode-practice")
+            page.tap('[data-nav="practice"]')
             quiz_at = page.evaluate("() => scrollY")
-            page.tap("#btn-mode-study")
+            page.tap('[data-nav="study"]')
             back = page.evaluate("() => scrollY")
             page.locator(".unit-tab").nth(2).tap()
             unit_at = page.evaluate("() => scrollY")
@@ -331,7 +342,14 @@ def check_audio_refresh() -> str:
             page.reload()
             page.wait_for_function(READY)
             verify(abs(page.evaluate(duration) - other["durationMs"]) < 30, "重录后刷新，放的还是旧录音")
-            verify(page.evaluate(downloaded) == ["o.mp3"], f"刷新时重复下载了没变的录音：{page.evaluate(downloaded)[:5]}")
+            # Service Worker 响应的 transferSize 可以为零。另核对新版本确实进入了缓存。
+            if page.evaluate("!!navigator.serviceWorker.controller"):
+                page.wait_for_function("""async v => (await caches.match(
+                    new URL('assets/audio/letters/o.mp3?v=' + v, location.href))) !== undefined""",
+                    arg=other["v"], timeout=4000)
+                verify(not set(page.evaluate(downloaded)) - {"o.mp3"}, "刷新时下载了无关的录音")
+            else:
+                verify(page.evaluate(downloaded) == ["o.mp3"], "新版本未正确下载")
     return "重录后刷新立即用上新录音，其余走缓存"
 
 
@@ -357,6 +375,7 @@ def check_offline_html() -> str:
     verify(path.is_file() and path.read_text(encoding="utf-8") == build_single_html.render(),
            "离线单页版不是最新的，运行 python scripts/build_single_html.py")
     with open_page(path.as_uri(), 390, 664, phone=True, offline=True) as page:
+        select_starter(page)
         page.locator('.word-card[data-word="one"] .speaker-btn').tap()
         wait_card(page, "one", "d.fsmState === 'COMPLETE'")
         verify(not page.is_visible("#btn-mobile-qr"), "离线版里不该有扫码按钮")

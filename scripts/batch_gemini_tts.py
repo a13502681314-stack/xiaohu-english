@@ -255,6 +255,19 @@ def describe_clip(path: Path, marks_ms: list[int] | None = None) -> dict:
     return meta
 
 
+def alphabet_clips(alpha_pcm: np.ndarray) -> dict[str, np.ndarray]:
+    islands = segment_exact(alpha_pcm, 26, min_gap_hint_ms=260, min_dur_ms=110)
+    letters = {}
+    for i, (s, e) in enumerate(islands):
+        ch = chr(97 + i)
+        # F 的轻擦音在粗切分阈值以下，保留足够的尾音交给精裁，且不越过下个字母。
+        limit = (e + islands[i + 1][0]) // 2 if i + 1 < len(islands) else alpha_pcm.size
+        pad_s = max(0, s - int(0.025 * WORK_SR))
+        pad_e = min(limit, e + int((0.350 if ch == 'f' else 0.045) * WORK_SR))
+        letters[ch] = trim_pcm(alpha_pcm[pad_s:pad_e], pad_head=0.006, pad_tail=0.024)
+    return letters
+
+
 def main() -> None:
     t0 = time.time()
     units = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(UNITS_DIR.glob("*.json"))]
@@ -265,17 +278,11 @@ def main() -> None:
     alpha_prompt = " ... ".join(c.upper() for c in alpha_chars) + "."
     alpha_wav, used_model = synth_batch("batch_00_alphabet", alpha_prompt, STYLE_ALPHABET)
     alpha_pcm = decode_pcm(alpha_wav, WORK_SR)
-    alpha_islands = segment_exact(alpha_pcm, 26, min_gap_hint_ms=260, min_dur_ms=110)
-
-    letter_pcms: dict[str, np.ndarray] = {}
+    letter_pcms = alphabet_clips(alpha_pcm)
     letter_meta: dict[str, dict] = {}
-    for ch, (s, e) in zip(alpha_chars, alpha_islands):
-        pad_s = max(0, s - int(0.025 * WORK_SR))
-        pad_e = min(alpha_pcm.size, e + int(0.045 * WORK_SR))
-        clip = trim_pcm(alpha_pcm[pad_s:pad_e], pad_head=0.006, pad_tail=0.024)
+    for ch, clip in letter_pcms.items():
         out_p = AUDIO_DIR / "letters" / f"{ch}.mp3"
         encode_mp3(clip, out_p)
-        letter_pcms[ch] = clip
         letter_meta[ch] = describe_clip(out_p)
     print(f"26 个标准单字母完成（时长范围：{min(m['durationMs'] for m in letter_meta.values()):.0f}~{max(m['durationMs'] for m in letter_meta.values()):.0f}ms）", flush=True)
 

@@ -11,19 +11,23 @@ import { PracticeEngine } from './practice_engine.js';
 
 // 点读和闯关记录存在这台设备的浏览器里。微信等环境可能禁用存储，读写失败时只是不保存
 const PROGRESS_KEY = 'pep3a-progress-v1';
+// 旧版 solved 只说明做完过题目，不能据此推断题型或一次答对。
+const PROGRESS_FIELDS = ['read', 'solved', 'missingFirstTry', 'scrambleFirstTry'];
 
 function loadProgress() {
+  let saved;
   try {
-    const saved = JSON.parse(localStorage.getItem(PROGRESS_KEY)) || {};
-    return { read: new Set(saved.read), solved: new Set(saved.solved) };
-  } catch (_) {
-    return { read: new Set(), solved: new Set() };
-  }
+    saved = JSON.parse(localStorage.getItem(PROGRESS_KEY));
+  } catch (_) {}
+  return Object.fromEntries(PROGRESS_FIELDS.map((key) => [
+    key, new Set(Array.isArray(saved?.[key]) ? saved[key] : []),
+  ]));
 }
 
 function saveProgress(progress) {
   try {
-    localStorage.setItem(PROGRESS_KEY, JSON.stringify({ read: [...progress.read], solved: [...progress.solved] }));
+    const saved = Object.fromEntries(PROGRESS_FIELDS.map((key) => [key, [...progress[key]]]));
+    localStorage.setItem(PROGRESS_KEY, JSON.stringify(saved));
   } catch (_) {}
 }
 
@@ -48,7 +52,7 @@ class SpellPointReadApp {
     this.telemetryOpen = false;
     this.studyScrollY = 0; // 去闯关前，词卡列表滑到了哪里
 
-    /** @type {{read: Set<string>, solved: Set<string>}} 听完过的词卡、拼对过的词卡 */
+    /** @type {Record<string, Set<string>>} 已点读、已完成以及各题型曾一次答对的词卡 */
     this.progress = loadProgress();
     /** @type {Map<string, HTMLElement>} */
     this.cardElements = new Map();
@@ -59,8 +63,9 @@ class SpellPointReadApp {
       manifest,
       (snapshot) => this.applyCardVisualState(snapshot)
     );
-    this.practice = new PracticeEngine(this.audio, manifest, (wordId) => {
+    this.practice = new PracticeEngine(this.audio, manifest, (wordId, result) => {
       this.progress.solved.add(wordId);
+      if (result.firstTry) this.progress[result.subMode + 'FirstTry'].add(wordId);
       saveProgress(this.progress);
     });
 
@@ -529,7 +534,8 @@ class SpellPointReadApp {
     await this.sequencer.playEntireUnit(words, (wordObj) => {
       const el = this.cardElements.get(wordObj.id);
       if (el) {
-        el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        const top = document.querySelector('.top-console').getBoundingClientRect().bottom;
+        window.scrollTo({top: window.scrollY + el.getBoundingClientRect().top - top - 12, behavior:'smooth'});
       }
     });
     this.updateAutoplayButton(false);
@@ -586,6 +592,10 @@ class SpellPointReadApp {
 
     const { solved } = this.progress;
     const solvedCount = this.practice.words.filter((item) => solved.has(item.id)).length;
+    const firstTry = this.progress[q.subMode + 'FirstTry'];
+    const firstTryCount = this.practice.words.filter((item) => firstTry.has(item.id)).length;
+    const verb = q.subMode === 'missing' ? '补' : '拼';
+    const feedback = q.firstTry ? `一次就${verb}对啦！` : `这回${verb}对啦！`;
     const wordPillsHtml = this.practice.words.map((item, idx) => `
       <button type="button" class="quiz-word-chip ${idx === this.practice.currentIndex ? 'is-current' : ''} ${solved.has(item.id) ? 'is-solved' : ''}" data-quiz-idx="${idx}">
         ${solved.has(item.id) ? '✓' : `${idx + 1}.`} ${this.escapeHtml(item.meaningSpeak)}
@@ -604,8 +614,9 @@ class SpellPointReadApp {
             </button>
           </div>
           <div class="quiz-score">
-            <span>拼对 <strong>${solvedCount} / ${this.practice.words.length}</strong></span>
-            <span>连对 <strong>${this.practice.streak}</strong> 🔥</span>
+            <span>共完成 <strong>${solvedCount}/${this.practice.words.length}</strong></span>
+            <span>一次${verb}对 <strong>${firstTryCount}</strong></span>
+            <span>连对 <strong>${this.practice.streak}</strong></span>
           </div>
         </div>
 
@@ -633,7 +644,7 @@ class SpellPointReadApp {
         <footer class="quiz-footer">
           <div class="quiz-feedback">
             ${q.completed
-              ? `<span class="feedback-win">🎉 拼写全对！${this.escapeHtml(w.word)} → ${this.escapeHtml(w.meaningSpeak)}</span>`
+              ? `<span class="feedback-win">🎉 ${feedback}${this.escapeHtml(w.word)} → ${this.escapeHtml(w.meaningSpeak)}</span>`
               : `<span class="feedback-guide">${q.subMode === 'missing' ? '选对字母，补上空格' : '按顺序点字母，拼出这个词'}</span>`
             }
           </div>
@@ -701,9 +712,9 @@ class SpellPointReadApp {
   clearUnitProgress() {
     if (!window.confirm('清空这个单元的点读和闯关记录？')) return;
     for (const w of this.currentUnit?.words || []) {
-      this.progress.read.delete(w.id);
-      this.progress.solved.delete(w.id);
+      for (const key of PROGRESS_FIELDS) this.progress[key].delete(w.id);
     }
+    this.practice.question = null;
     saveProgress(this.progress);
     this.selectUnit(this.currentUnit.unitId);
   }

@@ -57,7 +57,7 @@ export class PracticeEngine {
   /**
    * @param {import('./audio_engine.js').PreloadedAudioEngine} audioEngine
    * @param {object} manifest
-   * @param {(wordId: string) => void} onSolved - 拼对一个词时回调
+   * @param {(wordId: string, result: {subMode: string, firstTry: boolean}) => void} onSolved - 完成本题时回调
    */
   constructor(audioEngine, manifest, onSolved) {
     this.audio = audioEngine;
@@ -71,6 +71,7 @@ export class PracticeEngine {
   }
 
   loadUnit(unit, startWordId = null) {
+    this.streak = 0;
     this.words = (unit?.words || []).filter((w) => w.letters.length >= 2);
     if (startWordId) {
       const found = this.words.findIndex((w) => w.id === startWordId);
@@ -83,6 +84,7 @@ export class PracticeEngine {
 
   setSubMode(mode) {
     if (mode === 'missing' || mode === 'scramble') {
+      if (mode !== this.subMode) this.streak = 0;
       this.subMode = mode;
       this.buildCurrentQuestion();
     }
@@ -154,12 +156,17 @@ export class PracticeEngine {
 
     optionTiles = shuffleWithDiff(optionTiles);
 
+    // 重练还没做完的同一道题时，不能抹掉刚才的试错。
+    const previous = this.question;
+    const sameAttempt = previous && !previous.completed &&
+      previous.wordObj.id === wordObj.id && previous.subMode === this.subMode;
     this.question = {
       wordObj,
       subMode: this.subMode,
       slots,
       optionTiles,
       completed: false,
+      firstTry: sameAttempt ? previous.firstTry : true,
       wrongPoolId: null,
       lastSolvedBeat: null,
     };
@@ -211,8 +218,8 @@ export class PracticeEngine {
 
       if (!remaining) {
         q.completed = true;
-        this.streak += 1;
-        this.onSolved(q.wordObj.id);
+        if (q.firstTry) this.streak += 1;
+        this.onSolved(q.wordObj.id, { subMode: q.subMode, firstTry: q.firstTry });
       }
 
       if (typeof onRender === 'function') onRender(q);
@@ -249,6 +256,7 @@ export class PracticeEngine {
 
     // 点错干扰项：播报所点字母让孩子听辨差异，并触发积木柔和摇晃提示
     this.streak = 0;
+    q.firstTry = false;
     q.wrongPoolId = tile.poolId;
     if (typeof onRender === 'function') onRender(q);
 

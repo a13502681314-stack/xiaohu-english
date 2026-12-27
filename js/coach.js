@@ -160,7 +160,7 @@ window.addEventListener('DOMContentLoaded', () => {
       ? `<div class="fox-progress" aria-label="本课进度"><div class="fox-progress__bar" style="width:${Math.round(progress * 100)}%"></div></div>`
       : '';
     const navRight = screen === 'home'
-      ? `<span class="fox-star-pill">⭐ 今日 ${data.history.filter((r) => r.day === day()).length} 星</span>`
+        ? `<span class="fox-star-pill">⚑ 已完成 ${trail.flags()} 轮</span>`
       : screen === 'parent'
       ? ''
       : button('home', '← 退出', 'fox-exit-btn');
@@ -187,8 +187,16 @@ window.addEventListener('DOMContentLoaded', () => {
     window.scrollTo(0, 0);
   }
 
+  const trail = window.createFoxTrail({
+    root, day, frame, button, clip, audio, sentences: deck, setScreen: value => { screen = value; }
+  });
   function home() {
-    screen = 'home';
+    const install = deferredInstallPrompt ? button('install', '📲 添加到手机桌面', 'fox-install-btn') : '';
+    trail.home(install);
+  }
+
+  function freeHome() {
+    screen = 'free';
     const last = data.lessons.at(-1);
     group = last ? (last.group + 1) % groups.length : 0;
     const doneToday = data.lessons.filter((l) => l.day === day()).length;
@@ -269,7 +277,8 @@ window.addEventListener('DOMContentLoaded', () => {
       [order[j], order[k]] = [order[k], order[j]];
     }
     for (const i of order) steps.push({ i, type: 'find' });
-    steps.push({ i: ids[0], type: 'say' });
+    const times = data.lessons.filter(l => l.group === g).length;
+    steps.push({ i: ids[times % ids.length], type: 'say' });
     n = 0;
     show();
   }
@@ -435,6 +444,8 @@ window.addEventListener('DOMContentLoaded', () => {
     frame(
       '',
       `<section class="fox-report-wrap">
+        ${trail.report()}
+        <h2 class="trail-subhead">自由玩 · 今日</h2>
         <div class="fox-kpi-grid">
           <div class="fox-kpi-card"><strong>${todayRounds}</strong><span>今日轮次</span></div>
           <div class="fox-kpi-card is-green"><strong>${firstTry}</strong><span>独立选对</span></div>
@@ -446,11 +457,11 @@ window.addEventListener('DOMContentLoaded', () => {
           <p>${
             needs.length
               ? '最近需要提示的词：<strong>' + needs.map((v) => v.w).join('、') + '</strong>。先一起听一遍，隔天再找。'
-              : '表现很稳！可以让孩子挑一张喜欢的图，你说英文他来指，再互换角色。'
+              : '可以让孩子挑一张喜欢的图，你说英文他来指，再互换角色。'
           }</p>
           <p>${
             list.length
-              ? '下轮系统会自动优先复习：<strong>' + list.slice(0, 3).map((i) => keys[i]).join('、') + '</strong>。'
+              ? '自由玩到期词（每轮最多复习两个）　<strong>' + list.map((i) => keys[i]).join('、') + '</strong>。'
               : '今天没有到期的复习词。孩子想停时随时可以停，保持轻松最重要。'
           }</p>
         </div>
@@ -474,12 +485,13 @@ window.addEventListener('DOMContentLoaded', () => {
   }
 
   function showDeckView(mode = 'study') {
+    const returningFromCoach = !root.hidden;
     document.body.classList.remove('with-coach');
     root.hidden = true;
     window.__SPELL_APP__?.audio.stopAll();
     window.__SPELL_APP__?.switchViewMode(mode);
     setTabbarState(mode, true);
-    window.scrollTo(0, 0);
+    if (returningFromCoach) window.scrollTo(0, 0);
   }
 
   function switchView() {
@@ -521,6 +533,8 @@ window.addEventListener('DOMContentLoaded', () => {
   root.onclick = (e) => {
     const id = e.target.closest('button')?.dataset.do;
     if (!id) return;
+    if (id.startsWith('trail-')) return trail.handle(id);
+    if (id === 'free') return freeHome();
     if (id === 'play') {
       const panel = root.querySelector('.fox-choices');
       if (panel && !ready) {
@@ -554,5 +568,6 @@ window.addEventListener('DOMContentLoaded', () => {
   };
 
   window.addEventListener('hashchange', switchView);
-  switchView();
+  if (window.__SPELL_APP__) switchView();
+  else setTimeout(switchView, 0);
 });

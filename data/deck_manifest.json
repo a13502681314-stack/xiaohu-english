@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T21:37:32+0800",
+  "generatedAt": "2026-12-27T22:50:00+0800",
   "voices": {
     "en": "gemini-3.8-flash-lite-tts:Sulafat",
     "zh": "zh-CN-XiaoxiaoNeural"
@@ -8,7 +8,7 @@
     "unitCount": 8,
     "totalCards": 125,
     "totalAudioFiles": 358,
-    "totalAudioBytes": 4038920
+    "totalAudioBytes": 4073096
   },
   "audio": {
     "letters": {
@@ -44,9 +44,9 @@
       },
       "f": {
         "path": "assets/audio/letters/f.mp3",
-        "v": "bdee2c29",
-        "bytes": 2924,
-        "durationMs": 285.33
+        "v": "b67edd4c",
+        "bytes": 5036,
+        "durationMs": 551.33
       },
       "g": {
         "path": "assets/audio/letters/g.mp3",
@@ -328,16 +328,16 @@
       },
       "friend": {
         "path": "assets/audio/spells/friend_3af00c.mp3",
-        "v": "44e87d13",
-        "bytes": 29228,
-        "durationMs": 3559.08,
+        "v": "34618148",
+        "bytes": 31340,
+        "durationMs": 3825.08,
         "marksMs": [
           0,
-          420,
-          1090,
-          1803,
-          2467,
-          3090
+          686,
+          1356,
+          2069,
+          2733,
+          3356
         ]
       },
       "good": {
@@ -406,9 +406,9 @@
       },
       "grandfather": {
         "path": "assets/audio/spells/grandfather_f308b6.mp3",
-        "v": "479c9f38",
-        "bytes": 57068,
-        "durationMs": 7041.96,
+        "v": "d21a4544",
+        "bytes": 59180,
+        "durationMs": 7307.96,
         "marksMs": [
           0,
           603,
@@ -416,11 +416,11 @@
           2045,
           2669,
           3273,
-          3693,
-          4465,
-          5096,
-          5844,
-          6507
+          3959,
+          4731,
+          5362,
+          6110,
+          6773
         ]
       },
       "grandmother": {
@@ -458,16 +458,16 @@
       },
       "father": {
         "path": "assets/audio/spells/father_0de959.mp3",
-        "v": "d2597335",
-        "bytes": 30956,
-        "durationMs": 3769.96,
+        "v": "46513327",
+        "bytes": 33068,
+        "durationMs": 4035.38,
         "marksMs": [
           0,
-          420,
-          1193,
-          1823,
-          2571,
-          3235
+          686,
+          1459,
+          2089,
+          2837,
+          3501
         ]
       },
       "me": {
@@ -496,16 +496,16 @@
       },
       "family": {
         "path": "assets/audio/spells/family_0d3fda.mp3",
-        "v": "d445de00",
-        "bytes": 30764,
-        "durationMs": 3761.62,
+        "v": "9858ead2",
+        "bytes": 32876,
+        "durationMs": 4027.62,
         "marksMs": [
           0,
-          420,
-          1193,
-          1816,
-          2528,
-          3171
+          686,
+          1459,
+          2082,
+          2794,
+          3437
         ]
       },
       "have": {
@@ -657,14 +657,14 @@
       },
       "fish": {
         "path": "assets/audio/spells/fish_83e4a9.mp3",
-        "v": "01020f8b",
-        "bytes": 19628,
-        "durationMs": 2369.33,
+        "v": "b4d031c9",
+        "bytes": 21740,
+        "durationMs": 2635.33,
         "marksMs": [
           0,
-          420,
-          1133,
-          1757
+          686,
+          1399,
+          2023
         ]
       },
       "bird": {
@@ -716,13 +716,13 @@
       },
       "fox": {
         "path": "assets/audio/spells/fox_2b95d1.mp3",
-        "v": "554c7802",
-        "bytes": 13676,
-        "durationMs": 1626.58,
+        "v": "d98d6d15",
+        "bytes": 15788,
+        "durationMs": 1892.58,
         "marksMs": [
           0,
-          420,
-          1052
+          686,
+          1318
         ]
       },
       "miss": {
@@ -849,17 +849,17 @@
       },
       "giraffe": {
         "path": "assets/audio/spells/giraffe_6975a7.mp3",
-        "v": "bede3b10",
-        "bytes": 33644,
-        "durationMs": 4127.38,
+        "v": "bfa80df4",
+        "bytes": 38060,
+        "durationMs": 4659.38,
         "marksMs": [
           0,
           603,
           1316,
           1986,
           2758,
-          3178,
-          3599
+          3444,
+          4131
         ]
       },
       "tall": {
@@ -876,14 +876,14 @@
       },
       "fast": {
         "path": "assets/audio/spells/fast_31d454.mp3",
-        "v": "77e53d85",
-        "bytes": 19244,
-        "durationMs": 2311.71,
+        "v": "bf7fb773",
+        "bytes": 21356,
+        "durationMs": 2577.71,
         "marksMs": [
           0,
-          420,
-          1193,
-          1816
+          686,
+          1459,
+          2082
         ]
       },
       "apple": {
@@ -915,14 +915,14 @@
       },
       "farm": {
         "path": "assets/audio/spells/farm_e67ed9.mp3",
-        "v": "6e07ea9a",
-        "bytes": 19436,
-        "durationMs": 2350.12,
+        "v": "db492320",
+        "bytes": 21740,
+        "durationMs": 2617.96,
         "marksMs": [
           0,
-          420,
-          1193,
-          1862
+          686,
+          1459,
+          2128
         ]
       },
       "air": {
@@ -1018,16 +1018,16 @@
       },
       "flower": {
         "path": "assets/audio/spells/flower_608f0b.mp3",
-        "v": "6522b5d0",
-        "bytes": 30188,
-        "durationMs": 3675.83,
+        "v": "822ab856",
+        "bytes": 32300,
+        "durationMs": 3941.83,
         "marksMs": [
           0,
-          420,
-          1063,
-          1694,
-          2477,
-          3141
+          686,
+          1329,
+          1960,
+          2743,
+          3407
         ]
       },
       "grass": {
@@ -1351,26 +1351,26 @@
       },
       "four": {
         "path": "assets/audio/spells/four_8cbad9.mp3",
-        "v": "81d5953b",
-        "bytes": 19628,
-        "durationMs": 2358.21,
+        "v": "2268c33d",
+        "bytes": 21740,
+        "durationMs": 2624.21,
         "marksMs": [
           0,
-          420,
-          1052,
-          1824
+          686,
+          1318,
+          2090
         ]
       },
       "five": {
         "path": "assets/audio/spells/five_30056e.mp3",
-        "v": "f5fee427",
-        "bytes": 20012,
-        "durationMs": 2415.5,
+        "v": "e5f771ce",
+        "bytes": 22124,
+        "durationMs": 2681.5,
         "marksMs": [
           0,
-          420,
-          1133,
-          1887
+          686,
+          1399,
+          2153
         ]
       },
       "six": {
@@ -1506,19 +1506,19 @@
       },
       "afternoon": {
         "path": "assets/audio/spells/afternoon_75631f.mp3",
-        "v": "ea1f7266",
-        "bytes": 44972,
-        "durationMs": 5531.58,
+        "v": "73a256d7",
+        "bytes": 47084,
+        "durationMs": 5797.58,
         "marksMs": [
           0,
           772,
-          1193,
-          1823,
-          2487,
-          3157,
-          3780,
-          4412,
-          5043
+          1459,
+          2089,
+          2753,
+          3423,
+          4046,
+          4678,
+          5309
         ]
       },
       "strawberry": {
@@ -1576,9 +1576,9 @@
       },
       "butterfly": {
         "path": "assets/audio/spells/butterfly_9fd830.mp3",
-        "v": "925bcfa1",
-        "bytes": 46316,
-        "durationMs": 5708.0,
+        "v": "9af649f3",
+        "bytes": 48428,
+        "durationMs": 5974.0,
         "marksMs": [
           0,
           688,
@@ -1587,8 +1587,8 @@
           2721,
           3385,
           4054,
-          4475,
-          5117
+          4741,
+          5383
         ]
       }
     },
@@ -3557,16 +3557,16 @@
           "exampleCn": "我对我的朋友们很好。",
           "spellAudio": {
             "path": "assets/audio/spells/friend_3af00c.mp3",
-            "v": "44e87d13",
-            "bytes": 29228,
-            "durationMs": 3559.08,
+            "v": "34618148",
+            "bytes": 31340,
+            "durationMs": 3825.08,
             "marksMs": [
               0,
-              420,
-              1090,
-              1803,
-              2467,
-              3090
+              686,
+              1356,
+              2069,
+              2733,
+              3356
             ]
           },
           "wordAudio": {
@@ -3865,9 +3865,9 @@
           "exampleCn": "这是我的（外）祖父。",
           "spellAudio": {
             "path": "assets/audio/spells/grandfather_f308b6.mp3",
-            "v": "479c9f38",
-            "bytes": 57068,
-            "durationMs": 7041.96,
+            "v": "d21a4544",
+            "bytes": 59180,
+            "durationMs": 7307.96,
             "marksMs": [
               0,
               603,
@@ -3875,11 +3875,11 @@
               2045,
               2669,
               3273,
-              3693,
-              4465,
-              5096,
-              5844,
-              6507
+              3959,
+              4731,
+              5362,
+              6110,
+              6773
             ]
           },
           "wordAudio": {
@@ -4034,16 +4034,16 @@
           "exampleCn": "这是我的父亲。",
           "spellAudio": {
             "path": "assets/audio/spells/father_0de959.mp3",
-            "v": "d2597335",
-            "bytes": 30956,
-            "durationMs": 3769.96,
+            "v": "46513327",
+            "bytes": 33068,
+            "durationMs": 4035.38,
             "marksMs": [
               0,
-              420,
-              1193,
-              1823,
-              2571,
-              3235
+              686,
+              1459,
+              2089,
+              2837,
+              3501
             ]
           },
           "wordAudio": {
@@ -4179,16 +4179,16 @@
           "exampleCn": "看！这是我的家庭。",
           "spellAudio": {
             "path": "assets/audio/spells/family_0d3fda.mp3",
-            "v": "d445de00",
-            "bytes": 30764,
-            "durationMs": 3761.62,
+            "v": "9858ead2",
+            "bytes": 32876,
+            "durationMs": 4027.62,
             "marksMs": [
               0,
-              420,
-              1193,
-              1816,
-              2528,
-              3171
+              686,
+              1459,
+              2082,
+              2794,
+              3437
             ]
           },
           "wordAudio": {
@@ -4800,14 +4800,14 @@
           "exampleCn": "像小鱼一样游泳。",
           "spellAudio": {
             "path": "assets/audio/spells/fish_83e4a9.mp3",
-            "v": "01020f8b",
-            "bytes": 19628,
-            "durationMs": 2369.33,
+            "v": "b4d031c9",
+            "bytes": 21740,
+            "durationMs": 2635.33,
             "marksMs": [
               0,
-              420,
-              1133,
-              1757
+              686,
+              1399,
+              2023
             ]
           },
           "wordAudio": {
@@ -5028,13 +5028,13 @@
           "exampleCn": "这是一只狐狸。",
           "spellAudio": {
             "path": "assets/audio/spells/fox_2b95d1.mp3",
-            "v": "554c7802",
-            "bytes": 13676,
-            "durationMs": 1626.58,
+            "v": "d98d6d15",
+            "bytes": 15788,
+            "durationMs": 1892.58,
             "marksMs": [
               0,
-              420,
-              1052
+              686,
+              1318
             ]
           },
           "wordAudio": {
@@ -5529,17 +5529,17 @@
           "exampleCn": "长颈鹿真高！",
           "spellAudio": {
             "path": "assets/audio/spells/giraffe_6975a7.mp3",
-            "v": "bede3b10",
-            "bytes": 33644,
-            "durationMs": 4127.38,
+            "v": "bfa80df4",
+            "bytes": 38060,
+            "durationMs": 4659.38,
             "marksMs": [
               0,
               603,
               1316,
               1986,
               2758,
-              3178,
-              3599
+              3444,
+              4131
             ]
           },
           "wordAudio": {
@@ -5624,14 +5624,14 @@
           "exampleCn": "狮子很快。",
           "spellAudio": {
             "path": "assets/audio/spells/fast_31d454.mp3",
-            "v": "77e53d85",
-            "bytes": 19244,
-            "durationMs": 2311.71,
+            "v": "bf7fb773",
+            "bytes": 21356,
+            "durationMs": 2577.71,
             "marksMs": [
               0,
-              420,
-              1193,
-              1816
+              686,
+              1459,
+              2082
             ]
           },
           "wordAudio": {
@@ -5782,14 +5782,14 @@
           "exampleCn": "你们喜欢农场吗？",
           "spellAudio": {
             "path": "assets/audio/spells/farm_e67ed9.mp3",
-            "v": "6e07ea9a",
-            "bytes": 19436,
-            "durationMs": 2350.12,
+            "v": "db492320",
+            "bytes": 21740,
+            "durationMs": 2617.96,
             "marksMs": [
               0,
-              420,
-              1193,
-              1862
+              686,
+              1459,
+              2128
             ]
           },
           "wordAudio": {
@@ -6170,16 +6170,16 @@
           "exampleCn": "我们可以给花朵浇水。",
           "spellAudio": {
             "path": "assets/audio/spells/flower_608f0b.mp3",
-            "v": "6522b5d0",
-            "bytes": 30188,
-            "durationMs": 3675.83,
+            "v": "822ab856",
+            "bytes": 32300,
+            "durationMs": 3941.83,
             "marksMs": [
               0,
-              420,
-              1063,
-              1694,
-              2477,
-              3141
+              686,
+              1329,
+              1960,
+              2743,
+              3407
             ]
           },
           "wordAudio": {
@@ -7504,14 +7504,14 @@
           "exampleCn": "一，二，三，四！",
           "spellAudio": {
             "path": "assets/audio/spells/four_8cbad9.mp3",
-            "v": "81d5953b",
-            "bytes": 19628,
-            "durationMs": 2358.21,
+            "v": "2268c33d",
+            "bytes": 21740,
+            "durationMs": 2624.21,
             "marksMs": [
               0,
-              420,
-              1052,
-              1824
+              686,
+              1318,
+              2090
             ]
           },
           "wordAudio": {
@@ -7550,14 +7550,14 @@
           "exampleCn": "我五岁了。",
           "spellAudio": {
             "path": "assets/audio/spells/five_30056e.mp3",
-            "v": "f5fee427",
-            "bytes": 20012,
-            "durationMs": 2415.5,
+            "v": "e5f771ce",
+            "bytes": 22124,
+            "durationMs": 2681.5,
             "marksMs": [
               0,
-              420,
-              1133,
-              1887
+              686,
+              1399,
+              2153
             ]
           },
           "wordAudio": {
@@ -8176,19 +8176,19 @@
           "exampleCn": "下午好！",
           "spellAudio": {
             "path": "assets/audio/spells/afternoon_75631f.mp3",
-            "v": "ea1f7266",
-            "bytes": 44972,
-            "durationMs": 5531.58,
+            "v": "73a256d7",
+            "bytes": 47084,
+            "durationMs": 5797.58,
             "marksMs": [
               0,
               772,
-              1193,
-              1823,
-              2487,
-              3157,
-              3780,
-              4412,
-              5043
+              1459,
+              2089,
+              2753,
+              3423,
+              4046,
+              4678,
+              5309
             ]
           },
           "wordAudio": {
@@ -8236,9 +8236,9 @@
           "exampleCn": "我的爷爷很慈祥。",
           "spellAudio": {
             "path": "assets/audio/spells/grandfather_f308b6.mp3",
-            "v": "479c9f38",
-            "bytes": 57068,
-            "durationMs": 7041.96,
+            "v": "d21a4544",
+            "bytes": 59180,
+            "durationMs": 7307.96,
             "marksMs": [
               0,
               603,
@@ -8246,11 +8246,11 @@
               2045,
               2669,
               3273,
-              3693,
-              4465,
-              5096,
-              5844,
-              6507
+              3959,
+              4731,
+              5362,
+              6110,
+              6773
             ]
           },
           "wordAudio": {
@@ -8536,9 +8536,9 @@
           "exampleCn": "看那只五颜六色的蝴蝶。",
           "spellAudio": {
             "path": "assets/audio/spells/butterfly_9fd830.mp3",
-            "v": "925bcfa1",
-            "bytes": 46316,
-            "durationMs": 5708.0,
+            "v": "9af649f3",
+            "bytes": 48428,
+            "durationMs": 5974.0,
             "marksMs": [
               0,
               688,
@@ -8547,8 +8547,8 @@
               2721,
               3385,
               4054,
-              4475,
-              5117
+              4741,
+              5383
             ]
           },
           "wordAudio": {
@@ -8985,19 +8985,19 @@
           "exampleCn": "下午好，怀特老师！",
           "spellAudio": {
             "path": "assets/audio/spells/afternoon_75631f.mp3",
-            "v": "ea1f7266",
-            "bytes": 44972,
-            "durationMs": 5531.58,
+            "v": "73a256d7",
+            "bytes": 47084,
+            "durationMs": 5797.58,
             "marksMs": [
               0,
               772,
-              1193,
-              1823,
-              2487,
-              3157,
-              3780,
-              4412,
-              5043
+              1459,
+              2089,
+              2753,
+              3423,
+              4046,
+              4678,
+              5309
             ]
           },
           "wordAudio": {
@@ -9045,9 +9045,9 @@
           "exampleCn": "这是我的爷爷。",
           "spellAudio": {
             "path": "assets/audio/spells/grandfather_f308b6.mp3",
-            "v": "479c9f38",
-            "bytes": 57068,
-            "durationMs": 7041.96,
+            "v": "d21a4544",
+            "bytes": 59180,
+            "durationMs": 7307.96,
             "marksMs": [
               0,
               603,
@@ -9055,11 +9055,11 @@
               2045,
               2669,
               3273,
-              3693,
-              4465,
-              5096,
-              5844,
-              6507
+              3959,
+              4731,
+              5362,
+              6110,
+              6773
             ]
           },
           "wordAudio": {
