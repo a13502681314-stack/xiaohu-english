@@ -1,0 +1,1831 @@
+{
+ "assets/audio/letters/a.mp3": {
+  "recipe": "last|en-US-AriaNeural|-10%|A; A."
+ },
+ "assets/audio/letters/b.mp3": {
+  "recipe": "last|en-US-AriaNeural|-10%|B; B."
+ },
+ "assets/audio/letters/c.mp3": {
+  "recipe": "last|en-US-AriaNeural|-10%|C; C."
+ },
+ "assets/audio/letters/d.mp3": {
+  "recipe": "last|en-US-AriaNeural|-10%|D; D."
+ },
+ "assets/audio/letters/e.mp3": {
+  "recipe": "last|en-US-AriaNeural|-10%|E; E."
+ },
+ "assets/audio/letters/f.mp3": {
+  "recipe": "last|en-US-AriaNeural|-10%|F; F."
+ },
+ "assets/audio/letters/g.mp3": {
+  "recipe": "last|en-US-AriaNeural|-10%|G; G."
+ },
+ "assets/audio/letters/h.mp3": {
+  "recipe": "last|en-US-AriaNeural|-10%|H; H."
+ },
+ "assets/audio/letters/i.mp3": {
+  "recipe": "last|en-US-AriaNeural|-10%|I; I."
+ },
+ "assets/audio/letters/j.mp3": {
+  "recipe": "last|en-US-AriaNeural|-10%|J; J."
+ },
+ "assets/audio/letters/k.mp3": {
+  "recipe": "last|en-US-AriaNeural|-10%|K; K."
+ },
+ "assets/audio/letters/l.mp3": {
+  "recipe": "last|en-US-AriaNeural|-10%|L; L."
+ },
+ "assets/audio/letters/m.mp3": {
+  "recipe": "last|en-US-AriaNeural|-10%|M; M."
+ },
+ "assets/audio/letters/n.mp3": {
+  "recipe": "last|en-US-AriaNeural|-10%|N; N."
+ },
+ "assets/audio/letters/o.mp3": {
+  "recipe": "last|en-US-AriaNeural|-10%|O; O."
+ },
+ "assets/audio/letters/p.mp3": {
+  "recipe": "last|en-US-AriaNeural|-10%|P; P."
+ },
+ "assets/audio/letters/q.mp3": {
+  "recipe": "last|en-US-AriaNeural|-10%|Q; Q."
+ },
+ "assets/audio/letters/r.mp3": {
+  "recipe": "last|en-US-AriaNeural|-10%|R; R."
+ },
+ "assets/audio/letters/s.mp3": {
+  "recipe": "last|en-US-AriaNeural|-10%|S; S."
+ },
+ "assets/audio/letters/t.mp3": {
+  "recipe": "last|en-US-AriaNeural|-10%|T; T."
+ },
+ "assets/audio/letters/u.mp3": {
+  "recipe": "last|en-US-AriaNeural|-10%|U; U."
+ },
+ "assets/audio/letters/v.mp3": {
+  "recipe": "last|en-US-AriaNeural|-10%|V; V."
+ },
+ "assets/audio/letters/w.mp3": {
+  "recipe": "last|en-US-AriaNeural|-10%|W; W."
+ },
+ "assets/audio/letters/x.mp3": {
+  "recipe": "last|en-US-AriaNeural|-10%|X; X."
+ },
+ "assets/audio/letters/y.mp3": {
+  "recipe": "last|en-US-AriaNeural|-10%|Y; Y."
+ },
+ "assets/audio/letters/z.mp3": {
+  "recipe": "last|en-US-AriaNeural|-10%|Z; Z."
+ },
+ "assets/audio/spells/one_f97c5d.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|O N E",
+  "marksMs": [
+   0,
+   255,
+   526
+  ]
+ },
+ "assets/audio/spells/two_b8a9f7.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|T W O",
+  "marksMs": [
+   0,
+   272,
+   826
+  ]
+ },
+ "assets/audio/spells/three_35d6d3.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|T H R E E",
+  "marksMs": [
+   0,
+   284,
+   631,
+   812,
+   1056
+  ]
+ },
+ "assets/audio/spells/cat_d077f2.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|C A T",
+  "marksMs": [
+   0,
+   350,
+   625
+  ]
+ },
+ "assets/audio/spells/dog_06d80e.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|D O G",
+  "marksMs": [
+   0,
+   371,
+   640
+  ]
+ },
+ "assets/audio/spells/apple_1f3870.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|A P P L E",
+  "marksMs": [
+   0,
+   286,
+   586,
+   839,
+   1103
+  ]
+ },
+ "assets/audio/spells/rabbit_a51e47.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|R A B B I T",
+  "marksMs": [
+   0,
+   315,
+   617,
+   848,
+   1112,
+   1353
+  ]
+ },
+ "assets/audio/spells/elephant_e4b48f.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|E L E P H A N T",
+  "marksMs": [
+   0,
+   300,
+   554,
+   810,
+   1054,
+   1304,
+   1651,
+   1887
+  ]
+ },
+ "assets/audio/spells/afternoon_75631f.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|A F T E R N O O N",
+  "marksMs": [
+   0,
+   273,
+   584,
+   873,
+   1165,
+   1468,
+   1734,
+   1978,
+   2200
+  ]
+ },
+ "assets/audio/spells/grandfather_f308b6.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|G R A N D F A T H E R",
+  "marksMs": [
+   0,
+   397,
+   721,
+   968,
+   1245,
+   1512,
+   1793,
+   2103,
+   2374,
+   2756,
+   3008
+  ]
+ },
+ "assets/audio/spells/name_b06893.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|N A M E",
+  "marksMs": [
+   0,
+   236,
+   459,
+   681
+  ]
+ },
+ "assets/audio/spells/nice_7c6483.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|N I C E",
+  "marksMs": [
+   0,
+   254,
+   449,
+   830
+  ]
+ },
+ "assets/audio/spells/ear_d8ff99.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|E A R",
+  "marksMs": [
+   0,
+   241,
+   603
+  ]
+ },
+ "assets/audio/spells/hand_573ce5.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|H A N D",
+  "marksMs": [
+   0,
+   243,
+   597,
+   853
+  ]
+ },
+ "assets/audio/spells/eye_f19bd0.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|E Y E",
+  "marksMs": [
+   0,
+   257,
+   600
+  ]
+ },
+ "assets/audio/spells/mouth_cb5786.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|M O U T H",
+  "marksMs": [
+   0,
+   267,
+   448,
+   713,
+   962
+  ]
+ },
+ "assets/audio/spells/arm_f926b3.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|A R M",
+  "marksMs": [
+   0,
+   309,
+   603
+  ]
+ },
+ "assets/audio/spells/can_2c61eb.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|C A N",
+  "marksMs": [
+   0,
+   355,
+   680
+  ]
+ },
+ "assets/audio/spells/share_85e47a.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|S H A R E",
+  "marksMs": [
+   0,
+   291,
+   614,
+   864,
+   1087
+  ]
+ },
+ "assets/audio/spells/smile_3ddaeb.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|S M I L E",
+  "marksMs": [
+   0,
+   286,
+   519,
+   864,
+   1144
+  ]
+ },
+ "assets/audio/spells/listen_839d72.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|L I S T E N",
+  "marksMs": [
+   0,
+   255,
+   481,
+   806,
+   1116,
+   1386
+  ]
+ },
+ "assets/audio/spells/help_657f8b.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|H E L P",
+  "marksMs": [
+   0,
+   357,
+   638,
+   940
+  ]
+ },
+ "assets/audio/spells/say_a53ff6.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|S A Y",
+  "marksMs": [
+   0,
+   295,
+   503
+  ]
+ },
+ "assets/audio/spells/friend_3af00c.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|F R I E N D",
+  "marksMs": [
+   0,
+   256,
+   534,
+   794,
+   1105,
+   1376
+  ]
+ },
+ "assets/audio/spells/good_755f85.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|G O O D",
+  "marksMs": [
+   0,
+   402,
+   686,
+   928
+  ]
+ },
+ "assets/audio/spells/mum_63cd0b.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|M U M",
+  "marksMs": [
+   0,
+   241,
+   477
+  ]
+ },
+ "assets/audio/spells/dad_df3939.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|D A D",
+  "marksMs": [
+   0,
+   317,
+   570
+  ]
+ },
+ "assets/audio/spells/grandma_a5d19c.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|G R A N D M A",
+  "marksMs": [
+   0,
+   424,
+   766,
+   1044,
+   1316,
+   1574,
+   1830
+  ]
+ },
+ "assets/audio/spells/grandpa_224c1c.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|G R A N D P A",
+  "marksMs": [
+   0,
+   402,
+   739,
+   997,
+   1289,
+   1577,
+   1843
+  ]
+ },
+ "assets/audio/spells/grandmother_95d81d.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|G R A N D M O T H E R",
+  "marksMs": [
+   0,
+   389,
+   719,
+   950,
+   1214,
+   1450,
+   1686,
+   1974,
+   2248,
+   2624,
+   2888
+  ]
+ },
+ "assets/audio/spells/mother_6ee6a2.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|M O T H E R",
+  "marksMs": [
+   0,
+   254,
+   498,
+   748,
+   1118,
+   1333
+  ]
+ },
+ "assets/audio/spells/father_0de959.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|F A T H E R",
+  "marksMs": [
+   0,
+   279,
+   583,
+   841,
+   1223,
+   1454
+  ]
+ },
+ "assets/audio/spells/me_ab86a1.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|M E",
+  "marksMs": [
+   0,
+   239
+  ]
+ },
+ "assets/audio/spells/sister_daffd5.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|S I S T E R",
+  "marksMs": [
+   0,
+   294,
+   565,
+   899,
+   1191,
+   1483
+  ]
+ },
+ "assets/audio/spells/family_0d3fda.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|F A M I L Y",
+  "marksMs": [
+   0,
+   281,
+   533,
+   765,
+   1033,
+   1269
+  ]
+ },
+ "assets/audio/spells/have_b42dad.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|H A V E",
+  "marksMs": [
+   0,
+   327,
+   576,
+   935
+  ]
+ },
+ "assets/audio/spells/big_d86187.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|B I G",
+  "marksMs": [
+   0,
+   321,
+   634
+  ]
+ },
+ "assets/audio/spells/cousin_73d062.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|C O U S I N",
+  "marksMs": [
+   0,
+   438,
+   672,
+   908,
+   1144,
+   1374
+  ]
+ },
+ "assets/audio/spells/brother_e511e2.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|B R O T H E R",
+  "marksMs": [
+   0,
+   291,
+   562,
+   840,
+   1129,
+   1509,
+   1760
+  ]
+ },
+ "assets/audio/spells/baby_6848d7.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|B A B Y",
+  "marksMs": [
+   0,
+   307,
+   624,
+   830
+  ]
+ },
+ "assets/audio/spells/uncle_184867.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|U N C L E",
+  "marksMs": [
+   0,
+   256,
+   575,
+   941,
+   1214
+  ]
+ },
+ "assets/audio/spells/aunt_3824bb.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|A U N T",
+  "marksMs": [
+   0,
+   269,
+   547,
+   797
+  ]
+ },
+ "assets/audio/spells/small_eb5c13.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|S M A L L",
+  "marksMs": [
+   0,
+   283,
+   505,
+   790,
+   1077
+  ]
+ },
+ "assets/audio/spells/like_be1ab1.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|L I K E",
+  "marksMs": [
+   0,
+   228,
+   439,
+   747
+  ]
+ },
+ "assets/audio/spells/pet_6c43c0.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|P E T",
+  "marksMs": [
+   0,
+   284,
+   602
+  ]
+ },
+ "assets/audio/spells/fish_83e4a9.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|F I S H",
+  "marksMs": [
+   0,
+   268,
+   592,
+   843
+  ]
+ },
+ "assets/audio/spells/bird_abaecf.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|B I R D",
+  "marksMs": [
+   0,
+   330,
+   639,
+   876
+  ]
+ },
+ "assets/audio/spells/go_34d1f9.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|G O",
+  "marksMs": [
+   0,
+   429
+  ]
+ },
+ "assets/audio/spells/zoo_d2cbe6.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|Z O O",
+  "marksMs": [
+   0,
+   403,
+   666
+  ]
+ },
+ "assets/audio/spells/fox_2b95d1.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|F O X",
+  "marksMs": [
+   0,
+   276,
+   518
+  ]
+ },
+ "assets/audio/spells/miss_de13fc.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|M I S S",
+  "marksMs": [
+   0,
+   241,
+   566,
+   854
+  ]
+ },
+ "assets/audio/spells/panda_ce6164.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|P A N D A",
+  "marksMs": [
+   0,
+   278,
+   603,
+   918,
+   1203
+  ]
+ },
+ "assets/audio/spells/red_panda_e65e68.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|R E D P A N D A",
+  "marksMs": [
+   0,
+   263,
+   579,
+   863,
+   1115,
+   1423,
+   1720,
+   1968
+  ]
+ },
+ "assets/audio/spells/cute_02829f.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|C U T E",
+  "marksMs": [
+   0,
+   313,
+   532,
+   858
+  ]
+ },
+ "assets/audio/spells/monkey_d0763e.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|M O N K E Y",
+  "marksMs": [
+   0,
+   254,
+   463,
+   772,
+   1102,
+   1338
+  ]
+ },
+ "assets/audio/spells/tiger_43b909.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|T I G E R",
+  "marksMs": [
+   0,
+   362,
+   713,
+   1017,
+   1314
+  ]
+ },
+ "assets/audio/spells/lion_6b42d0.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|L I O N",
+  "marksMs": [
+   0,
+   265,
+   551,
+   793
+  ]
+ },
+ "assets/audio/spells/animal_1e4483.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|A N I M A L",
+  "marksMs": [
+   0,
+   268,
+   546,
+   851,
+   1087,
+   1338
+  ]
+ },
+ "assets/audio/spells/giraffe_6975a7.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|G I R A F F E",
+  "marksMs": [
+   0,
+   352,
+   635,
+   893,
+   1137,
+   1357,
+   1642
+  ]
+ },
+ "assets/audio/spells/tall_6ce1a1.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|T A L L",
+  "marksMs": [
+   0,
+   301,
+   650,
+   958
+  ]
+ },
+ "assets/audio/spells/fast_31d454.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|F A S T",
+  "marksMs": [
+   0,
+   280,
+   533,
+   827
+  ]
+ },
+ "assets/audio/spells/banana_72b302.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|B A N A N A",
+  "marksMs": [
+   0,
+   274,
+   601,
+   921,
+   1233,
+   1547
+  ]
+ },
+ "assets/audio/spells/farm_e67ed9.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|F A R M",
+  "marksMs": [
+   0,
+   289,
+   599,
+   864
+  ]
+ },
+ "assets/audio/spells/air_3c4588.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|A I R",
+  "marksMs": [
+   0,
+   291,
+   535
+  ]
+ },
+ "assets/audio/spells/orange_fe01d6.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|O R A N G E",
+  "marksMs": [
+   0,
+   293,
+   625,
+   912,
+   1199,
+   1566
+  ]
+ },
+ "assets/audio/spells/grape_b781cb.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|G R A P E",
+  "marksMs": [
+   0,
+   402,
+   718,
+   1002,
+   1308
+  ]
+ },
+ "assets/audio/spells/school_7516c3.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|S C H O O L",
+  "marksMs": [
+   0,
+   268,
+   510,
+   824,
+   1087,
+   1314
+  ]
+ },
+ "assets/audio/spells/garden_e2704f.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|G A R D E N",
+  "marksMs": [
+   0,
+   365,
+   726,
+   1066,
+   1351,
+   1676
+  ]
+ },
+ "assets/audio/spells/need_e877c5.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|N E E D",
+  "marksMs": [
+   0,
+   283,
+   515,
+   858
+  ]
+ },
+ "assets/audio/spells/water_946037.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|W A T E R",
+  "marksMs": [
+   0,
+   574,
+   890,
+   1188,
+   1472
+  ]
+ },
+ "assets/audio/spells/flower_608f0b.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|F L O W E R",
+  "marksMs": [
+   0,
+   283,
+   556,
+   729,
+   1245,
+   1504
+  ]
+ },
+ "assets/audio/spells/grass_09d440.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|G R A S S",
+  "marksMs": [
+   0,
+   392,
+   746,
+   1039,
+   1323
+  ]
+ },
+ "assets/audio/spells/plant_9ea0a3.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|P L A N T",
+  "marksMs": [
+   0,
+   321,
+   585,
+   821,
+   1071
+  ]
+ },
+ "assets/audio/spells/new_22af64.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|N E W",
+  "marksMs": [
+   0,
+   273,
+   502
+  ]
+ },
+ "assets/audio/spells/tree_c0af77.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|T R E E",
+  "marksMs": [
+   0,
+   310,
+   546,
+   829
+  ]
+ },
+ "assets/audio/spells/sun_ebd556.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|S U N",
+  "marksMs": [
+   0,
+   279,
+   477
+  ]
+ },
+ "assets/audio/spells/give_a1ec23.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|G I V E",
+  "marksMs": [
+   0,
+   411,
+   676,
+   1014
+  ]
+ },
+ "assets/audio/spells/them_e886b5.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|T H E M",
+  "marksMs": [
+   0,
+   299,
+   571,
+   896
+  ]
+ },
+ "assets/audio/spells/colour_296cc9.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|C O L O U R",
+  "marksMs": [
+   0,
+   402,
+   690,
+   951,
+   1090,
+   1340
+  ]
+ },
+ "assets/audio/spells/green_9f2741.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|G R E E N",
+  "marksMs": [
+   0,
+   374,
+   669,
+   1006,
+   1325
+  ]
+ },
+ "assets/audio/spells/red_bda964.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|R E D",
+  "marksMs": [
+   0,
+   277,
+   660
+  ]
+ },
+ "assets/audio/spells/blue_48d621.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|B L U E",
+  "marksMs": [
+   0,
+   305,
+   563,
+   833
+  ]
+ },
+ "assets/audio/spells/make_099daf.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|M A K E",
+  "marksMs": [
+   0,
+   241,
+   492,
+   835
+  ]
+ },
+ "assets/audio/spells/purple_bb7aed.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|P U R P L E",
+  "marksMs": [
+   0,
+   261,
+   483,
+   752,
+   1044,
+   1330
+  ]
+ },
+ "assets/audio/spells/brown_6ff47a.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|B R O W N",
+  "marksMs": [
+   0,
+   329,
+   644,
+   847,
+   1402
+  ]
+ },
+ "assets/audio/spells/bear_893b56.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|B E A R",
+  "marksMs": [
+   0,
+   316,
+   637,
+   1029
+  ]
+ },
+ "assets/audio/spells/yellow_d487dd.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|Y E L L O W",
+  "marksMs": [
+   0,
+   368,
+   688,
+   968,
+   1239,
+   1407
+  ]
+ },
+ "assets/audio/spells/duck_368466.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|D U C K",
+  "marksMs": [
+   0,
+   236,
+   445,
+   797
+  ]
+ },
+ "assets/audio/spells/sea_804f74.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|S E A",
+  "marksMs": [
+   0,
+   294,
+   600
+  ]
+ },
+ "assets/audio/spells/some_03d59e.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|S O M E",
+  "marksMs": [
+   0,
+   292,
+   500,
+   709
+  ]
+ },
+ "assets/audio/spells/pink_4a0b0d.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|P I N K",
+  "marksMs": [
+   0,
+   326,
+   680,
+   1035
+  ]
+ },
+ "assets/audio/spells/draw_817491.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|D R A W",
+  "marksMs": [
+   0,
+   361,
+   652,
+   895
+  ]
+ },
+ "assets/audio/spells/white_d508fe.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|W H I T E",
+  "marksMs": [
+   0,
+   558,
+   864,
+   1129,
+   1386
+  ]
+ },
+ "assets/audio/spells/black_1ffd9e.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|B L A C K",
+  "marksMs": [
+   0,
+   344,
+   639,
+   834,
+   1226
+  ]
+ },
+ "assets/audio/spells/four_8cbad9.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|F O U R",
+  "marksMs": [
+   0,
+   250,
+   433,
+   697
+  ]
+ },
+ "assets/audio/spells/five_30056e.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|F I V E",
+  "marksMs": [
+   0,
+   283,
+   560,
+   889
+  ]
+ },
+ "assets/audio/spells/six_f52b5e.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|S I X",
+  "marksMs": [
+   0,
+   253,
+   489
+  ]
+ },
+ "assets/audio/spells/seven_bb3aec.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|S E V E N",
+  "marksMs": [
+   0,
+   325,
+   560,
+   872,
+   1158
+  ]
+ },
+ "assets/audio/spells/eight_24d27c.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|E I G H T",
+  "marksMs": [
+   0,
+   298,
+   565,
+   916,
+   1356
+  ]
+ },
+ "assets/audio/spells/nine_c785e1.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|N I N E",
+  "marksMs": [
+   0,
+   262,
+   611,
+   906
+  ]
+ },
+ "assets/audio/spells/ten_b1b9a9.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|T E N",
+  "marksMs": [
+   0,
+   338,
+   673
+  ]
+ },
+ "assets/audio/spells/old_149603.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|O L D",
+  "marksMs": [
+   0,
+   306,
+   545
+  ]
+ },
+ "assets/audio/spells/year_84cdc7.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|Y E A R",
+  "marksMs": [
+   0,
+   319,
+   630,
+   951
+  ]
+ },
+ "assets/audio/spells/o_clock_43860e.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|O C L O C K",
+  "marksMs": [
+   0,
+   227,
+   629,
+   879,
+   1046,
+   1400
+  ]
+ },
+ "assets/audio/spells/cut_fe47aa.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|C U T",
+  "marksMs": [
+   0,
+   274,
+   481
+  ]
+ },
+ "assets/audio/spells/eat_9a97ed.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|E A T",
+  "marksMs": [
+   0,
+   228,
+   523
+  ]
+ },
+ "assets/audio/spells/cake_a1b858.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|C A K E",
+  "marksMs": [
+   0,
+   384,
+   691,
+   1018
+  ]
+ },
+ "assets/audio/spells/strawberry_495bf9.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|S T R A W B E R R Y",
+  "marksMs": [
+   0,
+   328,
+   649,
+   897,
+   1201,
+   1758,
+   2045,
+   2358,
+   2696,
+   2960
+  ]
+ },
+ "assets/audio/spells/watermelon_41fca3.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|W A T E R M E L O N",
+  "marksMs": [
+   0,
+   564,
+   880,
+   1204,
+   1480,
+   1808,
+   2108,
+   2421,
+   2717,
+   2911
+  ]
+ },
+ "assets/audio/spells/classroom_c75666.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|C L A S S R O O M",
+  "marksMs": [
+   0,
+   402,
+   646,
+   840,
+   1077,
+   1362,
+   1619,
+   1907,
+   2173
+  ]
+ },
+ "assets/audio/spells/butterfly_9fd830.mp3": {
+  "recipe": "spell|en-US-AriaNeural|-10%|B U T T E R F L Y",
+  "marksMs": [
+   0,
+   234,
+   491,
+   813,
+   1122,
+   1365,
+   1638,
+   1908,
+   2151
+  ]
+ },
+ "assets/audio/words/one_f97c5d.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|one"
+ },
+ "assets/audio/words/two_b8a9f7.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|two"
+ },
+ "assets/audio/words/three_35d6d3.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|three"
+ },
+ "assets/audio/words/cat_d077f2.mp3": {
+  "recipe": "last|en-US-AriaNeural|-4%|cat, cat."
+ },
+ "assets/audio/words/dog_06d80e.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|dog"
+ },
+ "assets/audio/words/apple_1f3870.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|apple"
+ },
+ "assets/audio/words/rabbit_a51e47.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|rabbit"
+ },
+ "assets/audio/words/elephant_e4b48f.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|elephant"
+ },
+ "assets/audio/words/afternoon_75631f.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|afternoon"
+ },
+ "assets/audio/words/grandfather_f308b6.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|grandfather"
+ },
+ "assets/audio/words/name_b06893.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|name"
+ },
+ "assets/audio/words/nice_7c6483.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|nice"
+ },
+ "assets/audio/words/ear_d8ff99.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|ear"
+ },
+ "assets/audio/words/hand_573ce5.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|hand"
+ },
+ "assets/audio/words/eye_f19bd0.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|eye"
+ },
+ "assets/audio/words/mouth_cb5786.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|mouth"
+ },
+ "assets/audio/words/arm_f926b3.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|arm"
+ },
+ "assets/audio/words/can_2c61eb.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|can"
+ },
+ "assets/audio/words/share_85e47a.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|share"
+ },
+ "assets/audio/words/smile_3ddaeb.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|smile"
+ },
+ "assets/audio/words/listen_839d72.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|listen"
+ },
+ "assets/audio/words/help_657f8b.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|help"
+ },
+ "assets/audio/words/say_a53ff6.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|say"
+ },
+ "assets/audio/words/friend_3af00c.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|friend"
+ },
+ "assets/audio/words/good_755f85.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|good"
+ },
+ "assets/audio/words/mum_63cd0b.mp3": {
+  "recipe": "last|en-US-AriaNeural|-4%|mum, mum."
+ },
+ "assets/audio/words/dad_df3939.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|dad"
+ },
+ "assets/audio/words/grandma_a5d19c.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|grandma"
+ },
+ "assets/audio/words/grandpa_224c1c.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|grandpa"
+ },
+ "assets/audio/words/grandmother_95d81d.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|grandmother"
+ },
+ "assets/audio/words/mother_6ee6a2.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|mother"
+ },
+ "assets/audio/words/father_0de959.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|father"
+ },
+ "assets/audio/words/me_ab86a1.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|me"
+ },
+ "assets/audio/words/sister_daffd5.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|sister"
+ },
+ "assets/audio/words/family_0d3fda.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|family"
+ },
+ "assets/audio/words/have_b42dad.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|have"
+ },
+ "assets/audio/words/big_d86187.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|big"
+ },
+ "assets/audio/words/cousin_73d062.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|cousin"
+ },
+ "assets/audio/words/brother_e511e2.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|brother"
+ },
+ "assets/audio/words/baby_6848d7.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|baby"
+ },
+ "assets/audio/words/uncle_184867.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|uncle"
+ },
+ "assets/audio/words/aunt_3824bb.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|aunt"
+ },
+ "assets/audio/words/small_eb5c13.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|small"
+ },
+ "assets/audio/words/like_be1ab1.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|like"
+ },
+ "assets/audio/words/pet_6c43c0.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|pet"
+ },
+ "assets/audio/words/fish_83e4a9.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|fish"
+ },
+ "assets/audio/words/bird_abaecf.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|bird"
+ },
+ "assets/audio/words/go_34d1f9.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|go"
+ },
+ "assets/audio/words/zoo_d2cbe6.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|zoo"
+ },
+ "assets/audio/words/fox_2b95d1.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|fox"
+ },
+ "assets/audio/words/miss_de13fc.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|Miss"
+ },
+ "assets/audio/words/panda_ce6164.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|panda"
+ },
+ "assets/audio/words/red_panda_e65e68.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|red panda"
+ },
+ "assets/audio/words/cute_02829f.mp3": {
+  "recipe": "last|en-US-AriaNeural|-4%|so cute!"
+ },
+ "assets/audio/words/monkey_d0763e.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|monkey"
+ },
+ "assets/audio/words/tiger_43b909.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|tiger"
+ },
+ "assets/audio/words/lion_6b42d0.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|lion"
+ },
+ "assets/audio/words/animal_1e4483.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|animal"
+ },
+ "assets/audio/words/giraffe_6975a7.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|giraffe"
+ },
+ "assets/audio/words/tall_6ce1a1.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|tall"
+ },
+ "assets/audio/words/fast_31d454.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|fast"
+ },
+ "assets/audio/words/banana_72b302.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|banana"
+ },
+ "assets/audio/words/farm_e67ed9.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|farm"
+ },
+ "assets/audio/words/air_3c4588.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|air"
+ },
+ "assets/audio/words/orange_fe01d6.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|orange"
+ },
+ "assets/audio/words/grape_b781cb.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|grape"
+ },
+ "assets/audio/words/school_7516c3.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|school"
+ },
+ "assets/audio/words/garden_e2704f.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|garden"
+ },
+ "assets/audio/words/need_e877c5.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|need"
+ },
+ "assets/audio/words/water_946037.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|water"
+ },
+ "assets/audio/words/flower_608f0b.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|flower"
+ },
+ "assets/audio/words/grass_09d440.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|grass"
+ },
+ "assets/audio/words/plant_9ea0a3.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|plant"
+ },
+ "assets/audio/words/new_22af64.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|new"
+ },
+ "assets/audio/words/tree_c0af77.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|tree"
+ },
+ "assets/audio/words/sun_ebd556.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|sun"
+ },
+ "assets/audio/words/give_a1ec23.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|give"
+ },
+ "assets/audio/words/them_e886b5.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|them"
+ },
+ "assets/audio/words/colour_296cc9.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|colour"
+ },
+ "assets/audio/words/green_9f2741.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|green"
+ },
+ "assets/audio/words/red_bda964.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|red"
+ },
+ "assets/audio/words/blue_48d621.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|blue"
+ },
+ "assets/audio/words/make_099daf.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|make"
+ },
+ "assets/audio/words/purple_bb7aed.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|purple"
+ },
+ "assets/audio/words/brown_6ff47a.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|brown"
+ },
+ "assets/audio/words/bear_893b56.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|bear"
+ },
+ "assets/audio/words/yellow_d487dd.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|yellow"
+ },
+ "assets/audio/words/duck_368466.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|duck"
+ },
+ "assets/audio/words/sea_804f74.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|sea"
+ },
+ "assets/audio/words/some_03d59e.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|some"
+ },
+ "assets/audio/words/pink_4a0b0d.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|pink"
+ },
+ "assets/audio/words/draw_817491.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|draw"
+ },
+ "assets/audio/words/white_d508fe.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|white"
+ },
+ "assets/audio/words/black_1ffd9e.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|black"
+ },
+ "assets/audio/words/four_8cbad9.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|four"
+ },
+ "assets/audio/words/five_30056e.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|five"
+ },
+ "assets/audio/words/six_f52b5e.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|six"
+ },
+ "assets/audio/words/seven_bb3aec.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|seven"
+ },
+ "assets/audio/words/eight_24d27c.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|eight"
+ },
+ "assets/audio/words/nine_c785e1.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|nine"
+ },
+ "assets/audio/words/ten_b1b9a9.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|ten"
+ },
+ "assets/audio/words/old_149603.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|old"
+ },
+ "assets/audio/words/year_84cdc7.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|year"
+ },
+ "assets/audio/words/o_clock_43860e.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|o'clock"
+ },
+ "assets/audio/words/cut_fe47aa.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|cut"
+ },
+ "assets/audio/words/eat_9a97ed.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|eat"
+ },
+ "assets/audio/words/cake_a1b858.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|cake"
+ },
+ "assets/audio/words/strawberry_495bf9.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|strawberry"
+ },
+ "assets/audio/words/watermelon_41fca3.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|watermelon"
+ },
+ "assets/audio/words/classroom_c75666.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|classroom"
+ },
+ "assets/audio/words/butterfly_9fd830.mp3": {
+  "recipe": "whole|en-US-AriaNeural|-4%|butterfly"
+ },
+ "assets/audio/meanings/m_7941da94db.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|一"
+ },
+ "assets/audio/meanings/m_2d8be272c9.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|二"
+ },
+ "assets/audio/meanings/m_e662ff59a0.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|三"
+ },
+ "assets/audio/meanings/m_b655de688e.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|猫"
+ },
+ "assets/audio/meanings/m_5090e44ef9.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|狗"
+ },
+ "assets/audio/meanings/m_e6803e21b9.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|苹果"
+ },
+ "assets/audio/meanings/m_4c16854a6f.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|兔子"
+ },
+ "assets/audio/meanings/m_e33d101cae.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|大象"
+ },
+ "assets/audio/meanings/m_e2eb289cc3.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|下午"
+ },
+ "assets/audio/meanings/m_e571dca2d0.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|爷爷"
+ },
+ "assets/audio/meanings/m_689fad203a.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|名字"
+ },
+ "assets/audio/meanings/m_77d7ee23c5.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|友好"
+ },
+ "assets/audio/meanings/m_62507462c9.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|耳朵"
+ },
+ "assets/audio/meanings/m_3c7d183f1b.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|手"
+ },
+ "assets/audio/meanings/m_946f5c8c69.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|眼睛"
+ },
+ "assets/audio/meanings/m_3697bfcf41.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|嘴"
+ },
+ "assets/audio/meanings/m_22954d76f3.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|胳膊"
+ },
+ "assets/audio/meanings/m_eaa9c5c2f1.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|可以"
+ },
+ "assets/audio/meanings/m_c31f48f84e.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|分享"
+ },
+ "assets/audio/meanings/m_5acfd68d01.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|微笑"
+ },
+ "assets/audio/meanings/m_a34e856a68.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|倾听"
+ },
+ "assets/audio/meanings/m_92e3a830ae.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|帮助"
+ },
+ "assets/audio/meanings/m_ddc9d3d10d.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|说"
+ },
+ "assets/audio/meanings/m_9d53230a95.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|朋友"
+ },
+ "assets/audio/meanings/m_375ec8858f.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|好的"
+ },
+ "assets/audio/meanings/m_e6c7ee6003.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|妈妈"
+ },
+ "assets/audio/meanings/m_0d00c80f61.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|爸爸"
+ },
+ "assets/audio/meanings/m_2144381ade.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|奶奶"
+ },
+ "assets/audio/meanings/m_b27f597c46.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|母亲"
+ },
+ "assets/audio/meanings/m_a93e956a93.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|父亲"
+ },
+ "assets/audio/meanings/m_1681525453.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|我"
+ },
+ "assets/audio/meanings/m_2d35b91897.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|姐妹"
+ },
+ "assets/audio/meanings/m_622b43dc63.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|家庭"
+ },
+ "assets/audio/meanings/m_cc4ad2fd27.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|有"
+ },
+ "assets/audio/meanings/m_b5c4526da0.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|大的"
+ },
+ "assets/audio/meanings/m_f16eb919e5.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|表兄弟"
+ },
+ "assets/audio/meanings/m_c8b87810d3.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|兄弟"
+ },
+ "assets/audio/meanings/m_a5f5b319b2.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|婴儿"
+ },
+ "assets/audio/meanings/m_b25d786533.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|叔叔"
+ },
+ "assets/audio/meanings/m_d0160f65bb.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|阿姨"
+ },
+ "assets/audio/meanings/m_e1cf2c7ec8.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|小的"
+ },
+ "assets/audio/meanings/m_3d6c396cf4.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|喜欢"
+ },
+ "assets/audio/meanings/m_3f55e8066c.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|宠物"
+ },
+ "assets/audio/meanings/m_0857fa4e34.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|鱼"
+ },
+ "assets/audio/meanings/m_cdd7ce48a9.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|鸟"
+ },
+ "assets/audio/meanings/m_dfb9366c91.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|去"
+ },
+ "assets/audio/meanings/m_333209320a.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|动物园"
+ },
+ "assets/audio/meanings/m_d40275dd72.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|狐狸"
+ },
+ "assets/audio/meanings/m_295af37e05.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|老师"
+ },
+ "assets/audio/meanings/m_ae27871bdd.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|大熊猫"
+ },
+ "assets/audio/meanings/m_b2133f2f5b.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|小熊猫"
+ },
+ "assets/audio/meanings/m_9aa0836289.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|可爱的"
+ },
+ "assets/audio/meanings/m_5f024c07f4.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|猴子"
+ },
+ "assets/audio/meanings/m_38a3d1ca0b.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|老虎"
+ },
+ "assets/audio/meanings/m_a44a2ad494.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|狮子"
+ },
+ "assets/audio/meanings/m_83d7b8a4ba.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|动物"
+ },
+ "assets/audio/meanings/m_128cb009db.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|长颈鹿"
+ },
+ "assets/audio/meanings/m_dc1837bb3c.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|高的"
+ },
+ "assets/audio/meanings/m_90c771b674.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|快的"
+ },
+ "assets/audio/meanings/m_b7c03bbf2b.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|香蕉"
+ },
+ "assets/audio/meanings/m_fea5fe8086.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|农场"
+ },
+ "assets/audio/meanings/m_8ba12c2c3d.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|空气"
+ },
+ "assets/audio/meanings/m_f24b6a3781.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|橙子"
+ },
+ "assets/audio/meanings/m_05b1b3102b.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|葡萄"
+ },
+ "assets/audio/meanings/m_413b738061.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|学校"
+ },
+ "assets/audio/meanings/m_1653a3b04d.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|花园"
+ },
+ "assets/audio/meanings/m_df16ffceb3.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|需要"
+ },
+ "assets/audio/meanings/m_eab619fba2.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|水"
+ },
+ "assets/audio/meanings/m_622c773a51.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|花朵"
+ },
+ "assets/audio/meanings/m_ee20703410.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|草地"
+ },
+ "assets/audio/meanings/m_9b230ac3e8.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|植物"
+ },
+ "assets/audio/meanings/m_a8daa21ede.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|新的"
+ },
+ "assets/audio/meanings/m_302f276a93.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|树"
+ },
+ "assets/audio/meanings/m_d32b766612.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|太阳"
+ },
+ "assets/audio/meanings/m_37186b95f5.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|给"
+ },
+ "assets/audio/meanings/m_b65d4db6c2.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|它们"
+ },
+ "assets/audio/meanings/m_6b36c6f7ec.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|颜色"
+ },
+ "assets/audio/meanings/m_d9bbeb4427.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|橙色"
+ },
+ "assets/audio/meanings/m_b2c712c788.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|绿色"
+ },
+ "assets/audio/meanings/m_5263651186.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|红色"
+ },
+ "assets/audio/meanings/m_9c9aabab3f.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|蓝色"
+ },
+ "assets/audio/meanings/m_7105106a36.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|做"
+ },
+ "assets/audio/meanings/m_e1e14bd3b8.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|紫色"
+ },
+ "assets/audio/meanings/m_3ef2c07421.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|棕色"
+ },
+ "assets/audio/meanings/m_8df702f4ac.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|熊"
+ },
+ "assets/audio/meanings/m_ddb86dd31c.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|黄色"
+ },
+ "assets/audio/meanings/m_450c4dd8b0.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|鸭子"
+ },
+ "assets/audio/meanings/m_6a00c1ae99.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|海洋"
+ },
+ "assets/audio/meanings/m_fae65ac05d.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|一些"
+ },
+ "assets/audio/meanings/m_97542386a9.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|粉色"
+ },
+ "assets/audio/meanings/m_806075baa8.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|画画"
+ },
+ "assets/audio/meanings/m_2fc96b2704.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|白色"
+ },
+ "assets/audio/meanings/m_9d2d1f62ae.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|黑色"
+ },
+ "assets/audio/meanings/m_21716cf311.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|四"
+ },
+ "assets/audio/meanings/m_1fcc29d077.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|五"
+ },
+ "assets/audio/meanings/m_61b453523d.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|六"
+ },
+ "assets/audio/meanings/m_aad6914f8f.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|七"
+ },
+ "assets/audio/meanings/m_edf1acd5c6.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|八"
+ },
+ "assets/audio/meanings/m_9b4851f85d.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|九"
+ },
+ "assets/audio/meanings/m_181245720b.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|十"
+ },
+ "assets/audio/meanings/m_2854fa1c12.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|岁"
+ },
+ "assets/audio/meanings/m_58e67f4f82.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|年纪"
+ },
+ "assets/audio/meanings/m_355490c5c0.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|点钟"
+ },
+ "assets/audio/meanings/m_11cf302b72.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|切块"
+ },
+ "assets/audio/meanings/m_a52b77dfc6.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|吃"
+ },
+ "assets/audio/meanings/m_daa6cfa7e2.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|蛋糕"
+ },
+ "assets/audio/meanings/m_4e9244f80e.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|草莓"
+ },
+ "assets/audio/meanings/m_b9af3fd5d3.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|西瓜"
+ },
+ "assets/audio/meanings/m_28c2fc3de8.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|教室"
+ },
+ "assets/audio/meanings/m_4d192dbe97.mp3": {
+  "recipe": "whole|zh-CN-XiaoxiaoNeural|+5%|蝴蝶"
+ }
+}

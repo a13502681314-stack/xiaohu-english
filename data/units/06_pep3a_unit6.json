@@ -1,0 +1,204 @@
+{
+  "unitId": "pep3a-unit6",
+  "order": 6,
+  "badge": "Unit 6",
+  "title": "Useful numbers · 有用的数字",
+  "subtitle": "数字 1–10、年龄与整点时间词汇（教材 p. 64–69）",
+  "theme": "#E11D48",
+  "words": [
+    {
+      "word": "one",
+      "ipa": "/wʌn/",
+      "syllables": [
+        "one"
+      ],
+      "meaningSpeak": "一",
+      "meaningFull": "一",
+      "page": "p. 65",
+      "example": "One more cut for the dog.",
+      "exampleCn": "再切一块给小狗。"
+    },
+    {
+      "word": "two",
+      "ipa": "/tuː/",
+      "syllables": [
+        "two"
+      ],
+      "meaningSpeak": "二",
+      "meaningFull": "二",
+      "page": "p. 65",
+      "example": "How many apples? Two.",
+      "exampleCn": "几个苹果？两个。"
+    },
+    {
+      "word": "three",
+      "ipa": "/θriː/",
+      "syllables": [
+        "three"
+      ],
+      "meaningSpeak": "三",
+      "meaningFull": "三",
+      "page": "p. 65",
+      "example": "One, two, three!",
+      "exampleCn": "一，二，三！"
+    },
+    {
+      "word": "four",
+      "ipa": "/fɔː(r)/",
+      "syllables": [
+        "four"
+      ],
+      "meaningSpeak": "四",
+      "meaningFull": "四",
+      "page": "p. 65",
+      "example": "One, two, three, four!",
+      "exampleCn": "一，二，三，四！"
+    },
+    {
+      "word": "five",
+      "ipa": "/faɪv/",
+      "syllables": [
+        "five"
+      ],
+      "meaningSpeak": "五",
+      "meaningFull": "五",
+      "page": "p. 64",
+      "example": "I'm five years old.",
+      "exampleCn": "我五岁了。"
+    },
+    {
+      "word": "six",
+      "ipa": "/sɪks/",
+      "syllables": [
+        "six"
+      ],
+      "meaningSpeak": "六",
+      "meaningFull": "六",
+      "page": "p. 67",
+      "example": "Six yuan, please.",
+      "exampleCn": "请付六元。"
+    },
+    {
+      "word": "seven",
+      "ipa": "/ˈsevn/",
+      "syllables": [
+        "sev",
+        "en"
+      ],
+      "meaningSpeak": "七",
+      "meaningFull": "七",
+      "page": "p. 68",
+      "example": "It's seven o'clock.",
+      "exampleCn": "七点钟了。"
+    },
+    {
+      "word": "eight",
+      "ipa": "/eɪt/",
+      "syllables": [
+        "eight"
+      ],
+      "meaningSpeak": "八",
+      "meaningFull": "八",
+      "page": "p. 68",
+      "example": "I have eight apples.",
+      "exampleCn": "我有八个苹果。"
+    },
+    {
+      "word": "nine",
+      "ipa": "/naɪn/",
+      "syllables": [
+        "nine"
+      ],
+      "meaningSpeak": "九",
+      "meaningFull": "九",
+      "page": "p. 68",
+      "example": "Nine birds in the tree.",
+      "exampleCn": "树上有九只鸟。"
+    },
+    {
+      "word": "ten",
+      "ipa": "/ten/",
+      "syllables": [
+        "ten"
+      ],
+      "meaningSpeak": "十",
+      "meaningFull": "十",
+      "page": "p. 67",
+      "example": "That's ten yuan, please.",
+      "exampleCn": "一共十元，谢谢。"
+    },
+    {
+      "word": "old",
+      "ipa": "/əʊld/",
+      "syllables": [
+        "old"
+      ],
+      "meaningSpeak": "岁",
+      "meaningFull": "（多少）岁；年纪；旧的",
+      "page": "p. 64",
+      "example": "How old are you?",
+      "exampleCn": "你几岁了？"
+    },
+    {
+      "word": "year",
+      "ipa": "/jɪə(r)/",
+      "syllables": [
+        "year"
+      ],
+      "meaningSpeak": "年纪",
+      "meaningFull": "年纪；年",
+      "page": "p. 64",
+      "example": "I'm five years old.",
+      "exampleCn": "我五岁了。"
+    },
+    {
+      "word": "o'clock",
+      "ipa": "/əˈklɒk/",
+      "syllables": [
+        "o'",
+        "clock"
+      ],
+      "meaningSpeak": "点钟",
+      "meaningFull": "（表示整点）……点钟",
+      "page": "p. 69",
+      "example": "It's seven o'clock. Hurry!",
+      "exampleCn": "七点钟了。快点！"
+    },
+    {
+      "word": "cut",
+      "ipa": "/kʌt/",
+      "syllables": [
+        "cut"
+      ],
+      "meaningSpeak": "切块",
+      "meaningFull": "切块",
+      "page": "p. 69",
+      "example": "One more cut for the dog.",
+      "exampleCn": "再切一块给小狗。"
+    },
+    {
+      "word": "eat",
+      "ipa": "/iːt/",
+      "syllables": [
+        "eat"
+      ],
+      "meaningSpeak": "吃",
+      "meaningFull": "吃",
+      "page": "p. 69",
+      "example": "Let's eat!",
+      "exampleCn": "我们开吃吧！"
+    },
+    {
+      "word": "cake",
+      "ipa": "/keɪk/",
+      "syllables": [
+        "cake"
+      ],
+      "meaningSpeak": "蛋糕",
+      "meaningFull": "蛋糕",
+      "page": "p. 69",
+      "example": "Happy birthday! Nice cake!",
+      "exampleCn": "生日快乐！好棒的蛋糕！"
+    }
+  ]
+}

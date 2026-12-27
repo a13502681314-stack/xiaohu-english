@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#f97316" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="小狐英语" />
+  <title>小狐英语 · 三年级陪练</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/png" href="assets/icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="assets/icons/icon-192.png" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-disclosure-mode="delayed" data-view-mode="study">
+  <section id="coach" hidden aria-label="小狐陪练"></section>
+  <!-- 顶部主控舱 -->
+  <header class="top-console">
+    <div class="top-console__inner">
+      <div class="brand-row">
+        <div class="brand-block">
+          <span class="brand-mark" aria-hidden="true">5B</span>
+          <div>
+            <h1 class="brand-title">人教 PEP 三年级英语上册 · 单词点读</h1>
+            <p class="brand-caption">点一下单词：先拼字母 O N E，再读 one，最后看中文</p>
+          </div>
+        </div>
+
+        <div class="control-cluster">
+          <div class="mode-switch" role="tablist" aria-label="学习模式切换">
+            <button type="button" class="mode-switch__btn is-active" id="btn-mode-study"><span class="label-full">点读记忆卡</span><span class="label-short">点读</span></button>
+            <button type="button" class="mode-switch__btn" id="btn-mode-practice"><span class="label-full">拼写小闯关</span><span class="label-short">闯关</span></button>
+          </div>
+
+          <button type="button" class="tool-btn" id="btn-disclosure" data-mode="delayed">
+            <span class="dot-indicator is-guarded"></span><span class="label-full">先听音，再看中文</span><span class="label-short">先听音</span>
+          </button>
+
+          <button type="button" class="tool-btn" id="btn-unit-autoplay">
+            <span class="label-full">▶ 本单元连播</span><span class="label-short">▶ 连播</span>
+          </button>
+
+          <button type="button" class="tool-btn tool-btn--ghost" id="btn-stop-all" title="停止播放">
+            ⏹ 停止
+          </button>
+
+          <a class="tool-btn" href="/qr" id="btn-mobile-qr" style="text-decoration:none;">
+            📱 手机扫码
+          </a>
+        </div>
+      </div>
+
+      <!-- 数据驱动单元切换栏 -->
+      <nav class="unit-tabs" id="unit-tabs" aria-label="教材单元列表"></nav>
+    </div>
+  </header>
+
+  <!-- 主内容区 -->
+  <main class="workspace">
+    <section class="unit-banner" aria-live="polite">
+      <div class="unit-banner__left">
+        <span class="unit-badge-pill" id="unit-badge">STARTER</span>
+        <div>
+          <h2 class="unit-banner__title" id="unit-title">加载单元中...</h2>
+          <p class="unit-banner__sub" id="unit-subtitle"></p>
+        </div>
+      </div>
+      <div class="unit-banner__stats">
+        <span class="stat-pill stat-pill--loading" id="pool-status">声音加载中…</span>
+        <button type="button" id="go-coach" class="link-btn">🦊 小狐陪练</button>
+        <span class="stat-pill" id="unit-progress">已点读 0 / 0</span>
+        <button type="button" class="link-btn" id="btn-clear-progress">清空记录</button>
+      </div>
+    </section>
+
+    <!-- 视图 1：五拍单元单词点读网格 -->
+    <section id="study-section" aria-label="单元单词卡片列表">
+      <div class="cards-grid" id="cards-grid"></div>
+    </section>
+
+    <!-- 视图 2：听完即练拼写小闯关 -->
+    <section id="practice-section" aria-label="听完即练拼写小闯关" hidden>
+      <div class="practice-stage" id="practice-stage"></div>
+    </section>
+  </main>
+
+  <!-- 播放时序面板，排查问题用：网址后加 ?debug 才显示 -->
+  <aside class="telemetry-bar" id="telemetry-bar" aria-label="播放时序" hidden>
+    <div class="telemetry-bar__row">
+      <div class="telemetry-metrics" id="telemetry-summary">
+        <span>首拍响应: <strong>--</strong></span>
+        <span>声画误差 Δ: <strong>--</strong></span>
+        <span>活跃音源: <strong>0</strong> (峰值 0)</span>
+        <span>抢占打断: <strong>0</strong> 次</span>
+      </div>
+      <button type="button" class="telemetry-toggle" id="btn-toggle-telemetry" aria-expanded="false">
+        五拍真实时序日志 ▲
+      </button>
+    </div>
+    <div class="telemetry-drawer" id="telemetry-drawer" hidden>
+      <table class="telemetry-table">
+        <thead>
+          <tr>
+            <th>拍序</th>
+            <th>FSM 状态</th>
+            <th>目标</th>
+            <th>DOM 点亮时刻</th>
+            <th>出声时刻 (误差 Δ)</th>
+            <th>结束时刻 (时长)</th>
+          </tr>
+        </thead>
+        <tbody id="telemetry-tbody">
+          <tr><td colspan="6">点击任意单词卡片即可捕获实时五拍声画同步毫秒时间戳</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </aside>
+
+  <script src="js/deck_data.js"></script>
+  <script src="js/coach.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

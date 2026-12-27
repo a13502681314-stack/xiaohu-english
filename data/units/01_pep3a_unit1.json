@@ -1,0 +1,191 @@
+{
+  "unitId": "pep3a-unit1",
+  "order": 1,
+  "badge": "Unit 1",
+  "title": "Making friends · 交朋友",
+  "subtitle": "身体部位与友好交往核心词汇（教材 p. 4–9）",
+  "theme": "#0D9488",
+  "words": [
+    {
+      "word": "name",
+      "ipa": "/neɪm/",
+      "syllables": [
+        "name"
+      ],
+      "meaningSpeak": "名字",
+      "meaningFull": "名字",
+      "page": "p. 4",
+      "example": "Hi! My name is Wu Binbin.",
+      "exampleCn": "嗨！我叫吴斌斌。"
+    },
+    {
+      "word": "nice",
+      "ipa": "/naɪs/",
+      "syllables": [
+        "nice"
+      ],
+      "meaningSpeak": "友好",
+      "meaningFull": "令人愉快的；友好的",
+      "page": "p. 4",
+      "example": "Nice to meet you.",
+      "exampleCn": "见到你很高兴。"
+    },
+    {
+      "word": "ear",
+      "ipa": "/ɪə(r)/",
+      "syllables": [
+        "ear"
+      ],
+      "meaningSpeak": "耳朵",
+      "meaningFull": "耳朵",
+      "page": "p. 5",
+      "example": "Point to your ear. Listen!",
+      "exampleCn": "指指你的耳朵。倾听！"
+    },
+    {
+      "word": "hand",
+      "ipa": "/hænd/",
+      "syllables": [
+        "hand"
+      ],
+      "meaningSpeak": "手",
+      "meaningFull": "手",
+      "page": "p. 5",
+      "example": "Wave your hand. Hello!",
+      "exampleCn": "挥挥你的手。你好！"
+    },
+    {
+      "word": "eye",
+      "ipa": "/aɪ/",
+      "syllables": [
+        "eye"
+      ],
+      "meaningSpeak": "眼睛",
+      "meaningFull": "眼睛",
+      "page": "p. 5",
+      "example": "Look into my eyes. Hi!",
+      "exampleCn": "看着我的眼睛。嗨！"
+    },
+    {
+      "word": "mouth",
+      "ipa": "/maʊθ/",
+      "syllables": [
+        "mouth"
+      ],
+      "meaningSpeak": "嘴",
+      "meaningFull": "嘴",
+      "page": "p. 5",
+      "example": "Point to your mouth. Smile!",
+      "exampleCn": "指指你的嘴。微笑！"
+    },
+    {
+      "word": "arm",
+      "ipa": "/ɑːm/",
+      "syllables": [
+        "arm"
+      ],
+      "meaningSpeak": "胳膊",
+      "meaningFull": "胳膊",
+      "page": "p. 5",
+      "example": "Wave your arm. Bye!",
+      "exampleCn": "挥挥你的胳膊。再见！"
+    },
+    {
+      "word": "can",
+      "ipa": "/kæn/",
+      "syllables": [
+        "can"
+      ],
+      "meaningSpeak": "可以",
+      "meaningFull": "可以；能够",
+      "page": "p. 7",
+      "example": "Hey, Sarah! We can share.",
+      "exampleCn": "嘿，萨拉！我们可以分享。"
+    },
+    {
+      "word": "share",
+      "ipa": "/ʃeə(r)/",
+      "syllables": [
+        "share"
+      ],
+      "meaningSpeak": "分享",
+      "meaningFull": "分享",
+      "page": "p. 7",
+      "example": "We can share.",
+      "exampleCn": "我们可以分享。"
+    },
+    {
+      "word": "smile",
+      "ipa": "/smaɪl/",
+      "syllables": [
+        "smile"
+      ],
+      "meaningSpeak": "微笑",
+      "meaningFull": "微笑；笑",
+      "page": "p. 8",
+      "example": "I smile.",
+      "exampleCn": "我微笑。"
+    },
+    {
+      "word": "listen",
+      "ipa": "/ˈlɪsn/",
+      "syllables": [
+        "lis",
+        "ten"
+      ],
+      "meaningSpeak": "倾听",
+      "meaningFull": "听；倾听",
+      "page": "p. 8",
+      "example": "I listen with care.",
+      "exampleCn": "我用心倾听。"
+    },
+    {
+      "word": "help",
+      "ipa": "/help/",
+      "syllables": [
+        "help"
+      ],
+      "meaningSpeak": "帮助",
+      "meaningFull": "帮助",
+      "page": "p. 8",
+      "example": "I help my friends.",
+      "exampleCn": "我帮助我的朋友。"
+    },
+    {
+      "word": "say",
+      "ipa": "/seɪ/",
+      "syllables": [
+        "say"
+      ],
+      "meaningSpeak": "说",
+      "meaningFull": "说；讲",
+      "page": "p. 9",
+      "example": "I say \"Hi!\" and \"Goodbye!\"",
+      "exampleCn": "我说“嗨！”和“再见！”"
+    },
+    {
+      "word": "friend",
+      "ipa": "/frend/",
+      "syllables": [
+        "friend"
+      ],
+      "meaningSpeak": "朋友",
+      "meaningFull": "朋友",
+      "page": "p. 9",
+      "example": "I am nice to my friends.",
+      "exampleCn": "我对我的朋友们很好。"
+    },
+    {
+      "word": "good",
+      "ipa": "/ɡʊd/",
+      "syllables": [
+        "good"
+      ],
+      "meaningSpeak": "好的",
+      "meaningFull": "好的",
+      "page": "p. 9",
+      "example": "Am I a good friend?",
+      "exampleCn": "我是一个好朋友吗？"
+    }
+  ]
+}

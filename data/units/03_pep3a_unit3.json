@@ -1,0 +1,286 @@
+{
+  "unitId": "pep3a-unit3",
+  "order": 3,
+  "badge": "Unit 3",
+  "title": "Our animal friends · 动物朋友",
+  "subtitle": "宠物与动物园野生动物词汇（教材 p. 28–33）",
+  "theme": "#16A34A",
+  "words": [
+    {
+      "word": "like",
+      "ipa": "/laɪk/",
+      "syllables": [
+        "like"
+      ],
+      "meaningSpeak": "喜欢",
+      "meaningFull": "喜欢",
+      "page": "p. 28",
+      "example": "I like your dog.",
+      "exampleCn": "我喜欢你的狗。"
+    },
+    {
+      "word": "dog",
+      "ipa": "/dɒɡ/",
+      "syllables": [
+        "dog"
+      ],
+      "meaningSpeak": "狗",
+      "meaningFull": "狗",
+      "page": "p. 28",
+      "example": "Run, run, run like a dog.",
+      "exampleCn": "像小狗一样奔跑。"
+    },
+    {
+      "word": "pet",
+      "ipa": "/pet/",
+      "syllables": [
+        "pet"
+      ],
+      "meaningSpeak": "宠物",
+      "meaningFull": "宠物",
+      "page": "p. 28",
+      "example": "Do you have a pet?",
+      "exampleCn": "你有宠物吗？"
+    },
+    {
+      "word": "cat",
+      "ipa": "/kæt/",
+      "syllables": [
+        "cat"
+      ],
+      "meaningSpeak": "猫",
+      "meaningFull": "猫",
+      "page": "p. 28",
+      "example": "Sleep, sleep, sleep like a cat.",
+      "exampleCn": "像小猫一样睡觉。"
+    },
+    {
+      "word": "fish",
+      "ipa": "/fɪʃ/",
+      "syllables": [
+        "fish"
+      ],
+      "meaningSpeak": "鱼",
+      "meaningFull": "鱼；鱼肉",
+      "page": "p. 29",
+      "example": "Swim, swim, swim like a fish.",
+      "exampleCn": "像小鱼一样游泳。"
+    },
+    {
+      "word": "bird",
+      "ipa": "/bɜːd/",
+      "syllables": [
+        "bird"
+      ],
+      "meaningSpeak": "鸟",
+      "meaningFull": "鸟",
+      "page": "p. 29",
+      "example": "Sing, sing, sing like a bird.",
+      "exampleCn": "像小鸟一样唱歌。"
+    },
+    {
+      "word": "rabbit",
+      "ipa": "/ˈræbɪt/",
+      "syllables": [
+        "rab",
+        "bit"
+      ],
+      "meaningSpeak": "兔子",
+      "meaningFull": "兔",
+      "page": "p. 29",
+      "example": "Hop, hop, hop like a rabbit.",
+      "exampleCn": "像兔子一样蹦跳。"
+    },
+    {
+      "word": "go",
+      "ipa": "/ɡəʊ/",
+      "syllables": [
+        "go"
+      ],
+      "meaningSpeak": "去",
+      "meaningFull": "去；走",
+      "page": "p. 31",
+      "example": "Let's go to the zoo!",
+      "exampleCn": "我们一起去动物园吧！"
+    },
+    {
+      "word": "zoo",
+      "ipa": "/zuː/",
+      "syllables": [
+        "zoo"
+      ],
+      "meaningSpeak": "动物园",
+      "meaningFull": "动物园",
+      "page": "p. 31",
+      "example": "Let's go to the zoo!",
+      "exampleCn": "我们去动物园吧！"
+    },
+    {
+      "word": "fox",
+      "ipa": "/fɒks/",
+      "syllables": [
+        "fox"
+      ],
+      "meaningSpeak": "狐狸",
+      "meaningFull": "狐狸",
+      "page": "p. 31",
+      "example": "It's a fox.",
+      "exampleCn": "这是一只狐狸。"
+    },
+    {
+      "word": "Miss",
+      "ipa": "/mɪs/",
+      "syllables": [
+        "Miss"
+      ],
+      "meaningSpeak": "老师",
+      "meaningFull": "（学生对女教师的称呼）老师；女士",
+      "page": "p. 31",
+      "example": "Miss White, what's that?",
+      "exampleCn": "怀特老师，那是什么？"
+    },
+    {
+      "word": "panda",
+      "ipa": "/ˈpændə/",
+      "syllables": [
+        "pan",
+        "da"
+      ],
+      "meaningSpeak": "大熊猫",
+      "meaningFull": "大熊猫",
+      "page": "p. 31",
+      "example": "Look! It's a panda.",
+      "exampleCn": "看！是一只大熊猫。"
+    },
+    {
+      "word": "red panda",
+      "ipa": "/ˌred ˈpændə/",
+      "syllables": [
+        "red",
+        "pan",
+        "da"
+      ],
+      "meaningSpeak": "小熊猫",
+      "meaningFull": "小熊猫",
+      "page": "p. 31",
+      "example": "It's a red panda. It's cute!",
+      "exampleCn": "这是一只小熊猫。真可爱！"
+    },
+    {
+      "word": "cute",
+      "ipa": "/kjuːt/",
+      "syllables": [
+        "cute"
+      ],
+      "meaningSpeak": "可爱的",
+      "meaningFull": "可爱的",
+      "page": "p. 31",
+      "example": "It's cute!",
+      "exampleCn": "它真可爱！"
+    },
+    {
+      "word": "monkey",
+      "ipa": "/ˈmʌŋki/",
+      "syllables": [
+        "mon",
+        "key"
+      ],
+      "meaningSpeak": "猴子",
+      "meaningFull": "猴子",
+      "page": "p. 32",
+      "example": "It's a monkey.",
+      "exampleCn": "这是一只猴子。"
+    },
+    {
+      "word": "tiger",
+      "ipa": "/ˈtaɪɡə(r)/",
+      "syllables": [
+        "ti",
+        "ger"
+      ],
+      "meaningSpeak": "老虎",
+      "meaningFull": "老虎",
+      "page": "p. 32",
+      "example": "It's a tiger.",
+      "exampleCn": "这是一只老虎。"
+    },
+    {
+      "word": "elephant",
+      "ipa": "/ˈelɪfənt/",
+      "syllables": [
+        "el",
+        "e",
+        "phant"
+      ],
+      "meaningSpeak": "大象",
+      "meaningFull": "大象",
+      "page": "p. 32",
+      "example": "The elephant is big!",
+      "exampleCn": "大象很大！"
+    },
+    {
+      "word": "lion",
+      "ipa": "/ˈlaɪən/",
+      "syllables": [
+        "li",
+        "on"
+      ],
+      "meaningSpeak": "狮子",
+      "meaningFull": "狮；狮子",
+      "page": "p. 32",
+      "example": "The lion is fast!",
+      "exampleCn": "狮子跑得快！"
+    },
+    {
+      "word": "animal",
+      "ipa": "/ˈænɪml/",
+      "syllables": [
+        "an",
+        "i",
+        "mal"
+      ],
+      "meaningSpeak": "动物",
+      "meaningFull": "动物",
+      "page": "p. 33",
+      "example": "Amazing animals!",
+      "exampleCn": "神奇的动物们！"
+    },
+    {
+      "word": "giraffe",
+      "ipa": "/dʒəˈrɑːf/",
+      "syllables": [
+        "gi",
+        "raffe"
+      ],
+      "meaningSpeak": "长颈鹿",
+      "meaningFull": "长颈鹿",
+      "page": "p. 33",
+      "example": "The giraffe is tall!",
+      "exampleCn": "长颈鹿真高！"
+    },
+    {
+      "word": "tall",
+      "ipa": "/tɔːl/",
+      "syllables": [
+        "tall"
+      ],
+      "meaningSpeak": "高的",
+      "meaningFull": "高的",
+      "page": "p. 33",
+      "example": "The giraffe is tall.",
+      "exampleCn": "长颈鹿很高。"
+    },
+    {
+      "word": "fast",
+      "ipa": "/fɑːst/",
+      "syllables": [
+        "fast"
+      ],
+      "meaningSpeak": "快的",
+      "meaningFull": "快的",
+      "page": "p. 33",
+      "example": "The lion is fast.",
+      "exampleCn": "狮子很快。"
+    }
+  ]
+}

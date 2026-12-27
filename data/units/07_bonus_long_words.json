@@ -1,0 +1,122 @@
+{
+  "unitId": "bonus-long-words",
+  "order": 7,
+  "badge": "长词进阶",
+  "title": "Challenge · 多音节长词分块挑战",
+  "subtitle": ">= 6 字母长词自适应音节托盘与防遗忘节拍训练",
+  "theme": "#4F46E5",
+  "words": [
+    {
+      "word": "elephant",
+      "ipa": "/ˈelɪfənt/",
+      "syllables": [
+        "el",
+        "e",
+        "phant"
+      ],
+      "meaningSpeak": "大象",
+      "meaningFull": "大象（3 音节 · 8 字母）",
+      "page": "p. 32",
+      "example": "The elephant has big ears.",
+      "exampleCn": "大象有大大的耳朵。"
+    },
+    {
+      "word": "afternoon",
+      "ipa": "/ˌɑːftəˈnuːn/",
+      "syllables": [
+        "af",
+        "ter",
+        "noon"
+      ],
+      "meaningSpeak": "下午",
+      "meaningFull": "下午（3 音节 · 9 字母）",
+      "page": "拓展",
+      "example": "Good afternoon!",
+      "exampleCn": "下午好！"
+    },
+    {
+      "word": "grandfather",
+      "ipa": "/ˈɡrænfɑːðə(r)/",
+      "syllables": [
+        "grand",
+        "fa",
+        "ther"
+      ],
+      "meaningSpeak": "爷爷",
+      "meaningFull": "（外）祖父；爷爷（3 音节 · 11 字母）",
+      "page": "p. 17",
+      "example": "My grandfather is kind.",
+      "exampleCn": "我的爷爷很慈祥。"
+    },
+    {
+      "word": "grandmother",
+      "ipa": "/ˈɡrænmʌðə(r)/",
+      "syllables": [
+        "grand",
+        "mo",
+        "ther"
+      ],
+      "meaningSpeak": "奶奶",
+      "meaningFull": "（外）祖母；奶奶（3 音节 · 11 字母）",
+      "page": "p. 17",
+      "example": "I love my grandmother.",
+      "exampleCn": "我爱我的奶奶。"
+    },
+    {
+      "word": "strawberry",
+      "ipa": "/ˈstrɔːbəri/",
+      "syllables": [
+        "straw",
+        "ber",
+        "ry"
+      ],
+      "meaningSpeak": "草莓",
+      "meaningFull": "草莓（3 音节 · 10 字母）",
+      "page": "拓展",
+      "example": "I like sweet strawberries.",
+      "exampleCn": "我喜欢甜草莓。"
+    },
+    {
+      "word": "watermelon",
+      "ipa": "/ˈwɔːtəmelən/",
+      "syllables": [
+        "wa",
+        "ter",
+        "mel",
+        "on"
+      ],
+      "meaningSpeak": "西瓜",
+      "meaningFull": "西瓜（4 音节 · 10 字母）",
+      "page": "拓展",
+      "example": "The watermelon is green and red.",
+      "exampleCn": "西瓜外绿内红。"
+    },
+    {
+      "word": "classroom",
+      "ipa": "/ˈklɑːsruːm/",
+      "syllables": [
+        "class",
+        "room"
+      ],
+      "meaningSpeak": "教室",
+      "meaningFull": "教室（复合双音节 · 9 字母）",
+      "page": "拓展",
+      "example": "Welcome to our classroom!",
+      "exampleCn": "欢迎来到我们的教室！"
+    },
+    {
+      "word": "butterfly",
+      "ipa": "/ˈbʌtəflaɪ/",
+      "syllables": [
+        "but",
+        "ter",
+        "fly"
+      ],
+      "meaningSpeak": "蝴蝶",
+      "meaningFull": "蝴蝶（3 音节 · 9 字母）",
+      "page": "拓展",
+      "example": "Look at the colourful butterfly.",
+      "exampleCn": "看那只五颜六色的蝴蝶。"
+    }
+  ]
+}

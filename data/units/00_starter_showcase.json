@@ -1,0 +1,138 @@
+{
+  "unitId": "starter-showcase",
+  "order": 0,
+  "badge": "精选实测",
+  "title": "Starter · 短长词精选实测营",
+  "subtitle": "覆盖 O-N-E-one-一 等短词与 elephant / afternoon 多音节长词",
+  "theme": "#2563EB",
+  "words": [
+    {
+      "word": "one",
+      "ipa": "/wʌn/",
+      "syllables": [
+        "one"
+      ],
+      "meaningSpeak": "一",
+      "meaningFull": "一（数字 1）",
+      "page": "p. 65",
+      "example": "One more cut for the dog.",
+      "exampleCn": "再切一块给小狗。"
+    },
+    {
+      "word": "two",
+      "ipa": "/tuː/",
+      "syllables": [
+        "two"
+      ],
+      "meaningSpeak": "二",
+      "meaningFull": "二（数字 2）",
+      "page": "p. 65",
+      "example": "How many apples? Two.",
+      "exampleCn": "几个苹果？两个。"
+    },
+    {
+      "word": "three",
+      "ipa": "/θriː/",
+      "syllables": [
+        "three"
+      ],
+      "meaningSpeak": "三",
+      "meaningFull": "三（数字 3）",
+      "page": "p. 65",
+      "example": "One, two, three! Jump!",
+      "exampleCn": "一、二、三！跳！"
+    },
+    {
+      "word": "cat",
+      "ipa": "/kæt/",
+      "syllables": [
+        "cat"
+      ],
+      "meaningSpeak": "猫",
+      "meaningFull": "猫",
+      "page": "p. 28",
+      "example": "Yes, I do. I have a cat.",
+      "exampleCn": "是的，我有一只猫。"
+    },
+    {
+      "word": "dog",
+      "ipa": "/dɒɡ/",
+      "syllables": [
+        "dog"
+      ],
+      "meaningSpeak": "狗",
+      "meaningFull": "狗",
+      "page": "p. 28",
+      "example": "I like your dog.",
+      "exampleCn": "我喜欢你的小狗。"
+    },
+    {
+      "word": "apple",
+      "ipa": "/ˈæpl/",
+      "syllables": [
+        "ap",
+        "ple"
+      ],
+      "meaningSpeak": "苹果",
+      "meaningFull": "苹果",
+      "page": "p. 40",
+      "example": "Mike, do you like apples?",
+      "exampleCn": "迈克，你喜欢苹果吗？"
+    },
+    {
+      "word": "rabbit",
+      "ipa": "/ˈræbɪt/",
+      "syllables": [
+        "rab",
+        "bit"
+      ],
+      "meaningSpeak": "兔子",
+      "meaningFull": "兔",
+      "page": "p. 29",
+      "example": "Hop, hop, hop like a rabbit!",
+      "exampleCn": "像小兔子一样跳一跳！"
+    },
+    {
+      "word": "elephant",
+      "ipa": "/ˈelɪfənt/",
+      "syllables": [
+        "el",
+        "e",
+        "phant"
+      ],
+      "meaningSpeak": "大象",
+      "meaningFull": "大象（8字母三音节长词）",
+      "page": "p. 32",
+      "example": "The elephant is big!",
+      "exampleCn": "这头大象真大！"
+    },
+    {
+      "word": "afternoon",
+      "ipa": "/ˌɑːftəˈnuːn/",
+      "syllables": [
+        "af",
+        "ter",
+        "noon"
+      ],
+      "meaningSpeak": "下午",
+      "meaningFull": "下午（9字母三音节拓展长词）",
+      "page": "拓展",
+      "example": "Good afternoon, Miss White!",
+      "exampleCn": "下午好，怀特老师！"
+    },
+    {
+      "word": "grandfather",
+      "ipa": "/ˈɡrænfɑːðə(r)/",
+      "syllables": [
+        "grand",
+        "fa",
+        "ther"
+      ],
+      "meaningSpeak": "爷爷",
+      "meaningFull": "（外）祖父；爷爷；外公（11字母长词）",
+      "page": "p. 17",
+      "example": "This is my grandfather.",
+      "exampleCn": "这是我的爷爷。"
+    }
+  ]
+}

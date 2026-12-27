@@ -1,0 +1,233 @@
+{
+  "unitId": "pep3a-unit4",
+  "order": 4,
+  "badge": "Unit 4",
+  "title": "Plants around us · 身边的植物",
+  "subtitle": "水果、农场与植物生长词汇（教材 p. 40–45）",
+  "theme": "#65A30D",
+  "words": [
+    {
+      "word": "apple",
+      "ipa": "/ˈæpl/",
+      "syllables": [
+        "ap",
+        "ple"
+      ],
+      "meaningSpeak": "苹果",
+      "meaningFull": "苹果",
+      "page": "p. 40",
+      "example": "Mike, do you like apples?",
+      "exampleCn": "迈克，你喜欢苹果吗？"
+    },
+    {
+      "word": "banana",
+      "ipa": "/bəˈnɑːnə/",
+      "syllables": [
+        "ba",
+        "na",
+        "na"
+      ],
+      "meaningSpeak": "香蕉",
+      "meaningFull": "香蕉",
+      "page": "p. 40",
+      "example": "Do you like bananas?",
+      "exampleCn": "你喜欢香蕉吗？"
+    },
+    {
+      "word": "farm",
+      "ipa": "/fɑːm/",
+      "syllables": [
+        "farm"
+      ],
+      "meaningSpeak": "农场",
+      "meaningFull": "农场",
+      "page": "p. 40",
+      "example": "Do you like the farm?",
+      "exampleCn": "你们喜欢农场吗？"
+    },
+    {
+      "word": "air",
+      "ipa": "/eə(r)/",
+      "syllables": [
+        "air"
+      ],
+      "meaningSpeak": "空气",
+      "meaningFull": "空气",
+      "page": "p. 40",
+      "example": "I like the fresh air.",
+      "exampleCn": "我喜欢新鲜的空气。"
+    },
+    {
+      "word": "orange",
+      "ipa": "/ˈɒrɪndʒ/",
+      "syllables": [
+        "or",
+        "ange"
+      ],
+      "meaningSpeak": "橙子",
+      "meaningFull": "橙子；柑橘",
+      "page": "p. 41",
+      "example": "Do you like oranges?",
+      "exampleCn": "你喜欢橙子吗？"
+    },
+    {
+      "word": "grape",
+      "ipa": "/ɡreɪp/",
+      "syllables": [
+        "grape"
+      ],
+      "meaningSpeak": "葡萄",
+      "meaningFull": "葡萄",
+      "page": "p. 41",
+      "example": "I like grapes.",
+      "exampleCn": "我喜欢葡萄。"
+    },
+    {
+      "word": "school",
+      "ipa": "/skuːl/",
+      "syllables": [
+        "school"
+      ],
+      "meaningSpeak": "学校",
+      "meaningFull": "学校",
+      "page": "p. 43",
+      "example": "The school gardens need help.",
+      "exampleCn": "学校花园需要帮助。"
+    },
+    {
+      "word": "garden",
+      "ipa": "/ˈɡɑːdn/",
+      "syllables": [
+        "gar",
+        "den"
+      ],
+      "meaningSpeak": "花园",
+      "meaningFull": "花园",
+      "page": "p. 43",
+      "example": "We love our school garden.",
+      "exampleCn": "我们喜爱学校花园。"
+    },
+    {
+      "word": "need",
+      "ipa": "/niːd/",
+      "syllables": [
+        "need"
+      ],
+      "meaningSpeak": "需要",
+      "meaningFull": "需要",
+      "page": "p. 43",
+      "example": "Plants need air, water and sun.",
+      "exampleCn": "植物需要空气、水和阳光。"
+    },
+    {
+      "word": "water",
+      "ipa": "/ˈwɔːtə(r)/",
+      "syllables": [
+        "wa",
+        "ter"
+      ],
+      "meaningSpeak": "水",
+      "meaningFull": "水；给……浇水",
+      "page": "p. 43",
+      "example": "We can water the flowers.",
+      "exampleCn": "我们可以给花浇水。"
+    },
+    {
+      "word": "flower",
+      "ipa": "/ˈflaʊə(r)/",
+      "syllables": [
+        "flow",
+        "er"
+      ],
+      "meaningSpeak": "花朵",
+      "meaningFull": "花；花朵",
+      "page": "p. 43",
+      "example": "We can water the flowers.",
+      "exampleCn": "我们可以给花朵浇水。"
+    },
+    {
+      "word": "grass",
+      "ipa": "/ɡrɑːs/",
+      "syllables": [
+        "grass"
+      ],
+      "meaningSpeak": "草地",
+      "meaningFull": "草；草地",
+      "page": "p. 43",
+      "example": "We can water the grass.",
+      "exampleCn": "我们可以给草地浇水。"
+    },
+    {
+      "word": "plant",
+      "ipa": "/plɑːnt/",
+      "syllables": [
+        "plant"
+      ],
+      "meaningSpeak": "植物",
+      "meaningFull": "种植；植物",
+      "page": "p. 43",
+      "example": "We can plant new trees.",
+      "exampleCn": "我们可以新种些树。"
+    },
+    {
+      "word": "new",
+      "ipa": "/njuː/",
+      "syllables": [
+        "new"
+      ],
+      "meaningSpeak": "新的",
+      "meaningFull": "新的",
+      "page": "p. 43",
+      "example": "We can plant new trees.",
+      "exampleCn": "我们可以种新树。"
+    },
+    {
+      "word": "tree",
+      "ipa": "/triː/",
+      "syllables": [
+        "tree"
+      ],
+      "meaningSpeak": "树",
+      "meaningFull": "树",
+      "page": "p. 43",
+      "example": "Apple trees need air, water and sun.",
+      "exampleCn": "苹果树需要空气、水和阳光。"
+    },
+    {
+      "word": "sun",
+      "ipa": "/sʌn/",
+      "syllables": [
+        "sun"
+      ],
+      "meaningSpeak": "太阳",
+      "meaningFull": "阳光；太阳",
+      "page": "p. 44",
+      "example": "Plants need air, water and sun.",
+      "exampleCn": "植物需要空气、水和太阳。"
+    },
+    {
+      "word": "give",
+      "ipa": "/ɡɪv/",
+      "syllables": [
+        "give"
+      ],
+      "meaningSpeak": "给",
+      "meaningFull": "给；提供",
+      "page": "p. 45",
+      "example": "Plants can give us many things.",
+      "exampleCn": "植物能给我们很多东西。"
+    },
+    {
+      "word": "them",
+      "ipa": "/ðem/",
+      "syllables": [
+        "them"
+      ],
+      "meaningSpeak": "它们",
+      "meaningFull": "它们；他们；她们",
+      "page": "p. 45",
+      "example": "We can help them grow.",
+      "exampleCn": "我们可以帮助它们生长。"
+    }
+  ]
+}

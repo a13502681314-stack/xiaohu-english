@@ -1,0 +1,253 @@
+{
+  "unitId": "pep3a-unit2",
+  "order": 2,
+  "badge": "Unit 2",
+  "title": "Different families · 不同的家庭",
+  "subtitle": "家庭成员与大小特征词汇（教材 p. 16–21）",
+  "theme": "#D97706",
+  "words": [
+    {
+      "word": "mum",
+      "ipa": "/mʌm/",
+      "syllables": [
+        "mum"
+      ],
+      "meaningSpeak": "妈妈",
+      "meaningFull": "（口语）妈妈",
+      "page": "p. 16",
+      "example": "Mum! Dad! This is my friend.",
+      "exampleCn": "妈妈！爸爸！这是我的朋友。"
+    },
+    {
+      "word": "dad",
+      "ipa": "/dæd/",
+      "syllables": [
+        "dad"
+      ],
+      "meaningSpeak": "爸爸",
+      "meaningFull": "（口语）爸爸；爹爹",
+      "page": "p. 16",
+      "example": "Hi, Dad!",
+      "exampleCn": "嗨，爸爸！"
+    },
+    {
+      "word": "grandma",
+      "ipa": "/ˈɡrænmɑː/",
+      "syllables": [
+        "grand",
+        "ma"
+      ],
+      "meaningSpeak": "奶奶",
+      "meaningFull": "奶奶；姥姥",
+      "page": "p. 16",
+      "example": "This is my grandma.",
+      "exampleCn": "这是我的奶奶。"
+    },
+    {
+      "word": "grandpa",
+      "ipa": "/ˈɡrænpɑː/",
+      "syllables": [
+        "grand",
+        "pa"
+      ],
+      "meaningSpeak": "爷爷",
+      "meaningFull": "爷爷；姥爷",
+      "page": "p. 16",
+      "example": "This is my grandpa.",
+      "exampleCn": "这是我的爷爷。"
+    },
+    {
+      "word": "grandfather",
+      "ipa": "/ˈɡrænfɑːðə(r)/",
+      "syllables": [
+        "grand",
+        "fa",
+        "ther"
+      ],
+      "meaningSpeak": "爷爷",
+      "meaningFull": "（外）祖父；爷爷；姥爷；外公",
+      "page": "p. 17",
+      "example": "This is my grandfather.",
+      "exampleCn": "这是我的（外）祖父。"
+    },
+    {
+      "word": "grandmother",
+      "ipa": "/ˈɡrænmʌðə(r)/",
+      "syllables": [
+        "grand",
+        "mo",
+        "ther"
+      ],
+      "meaningSpeak": "奶奶",
+      "meaningFull": "（外）祖母；奶奶；姥姥；外婆",
+      "page": "p. 17",
+      "example": "This is my grandmother.",
+      "exampleCn": "这是我的（外）祖母。"
+    },
+    {
+      "word": "mother",
+      "ipa": "/ˈmʌðə(r)/",
+      "syllables": [
+        "mo",
+        "ther"
+      ],
+      "meaningSpeak": "母亲",
+      "meaningFull": "母亲；妈妈",
+      "page": "p. 17",
+      "example": "This is my mother.",
+      "exampleCn": "这是我的母亲。"
+    },
+    {
+      "word": "father",
+      "ipa": "/ˈfɑːðə(r)/",
+      "syllables": [
+        "fa",
+        "ther"
+      ],
+      "meaningSpeak": "父亲",
+      "meaningFull": "父亲；爸爸",
+      "page": "p. 17",
+      "example": "This is my father.",
+      "exampleCn": "这是我的父亲。"
+    },
+    {
+      "word": "me",
+      "ipa": "/miː/",
+      "syllables": [
+        "me"
+      ],
+      "meaningSpeak": "我",
+      "meaningFull": "我（宾格）",
+      "page": "p. 17",
+      "example": "And this is me!",
+      "exampleCn": "这是我！"
+    },
+    {
+      "word": "sister",
+      "ipa": "/ˈsɪstə(r)/",
+      "syllables": [
+        "sis",
+        "ter"
+      ],
+      "meaningSpeak": "姐妹",
+      "meaningFull": "姐；妹",
+      "page": "p. 17",
+      "example": "This is my sister.",
+      "exampleCn": "这是我的妹妹。"
+    },
+    {
+      "word": "family",
+      "ipa": "/ˈfæməli/",
+      "syllables": [
+        "fam",
+        "i",
+        "ly"
+      ],
+      "meaningSpeak": "家庭",
+      "meaningFull": "家；家庭",
+      "page": "p. 17",
+      "example": "Look! This is my family.",
+      "exampleCn": "看！这是我的家庭。"
+    },
+    {
+      "word": "have",
+      "ipa": "/hæv/",
+      "syllables": [
+        "have"
+      ],
+      "meaningSpeak": "有",
+      "meaningFull": "有",
+      "page": "p. 19",
+      "example": "You have a big family.",
+      "exampleCn": "你有一个大家庭。"
+    },
+    {
+      "word": "big",
+      "ipa": "/bɪɡ/",
+      "syllables": [
+        "big"
+      ],
+      "meaningSpeak": "大的",
+      "meaningFull": "大的",
+      "page": "p. 19",
+      "example": "I have a big family.",
+      "exampleCn": "我有一个大家庭。"
+    },
+    {
+      "word": "cousin",
+      "ipa": "/ˈkʌzn/",
+      "syllables": [
+        "cou",
+        "sin"
+      ],
+      "meaningSpeak": "表兄弟",
+      "meaningFull": "堂（表）兄弟；堂（表）姐妹",
+      "page": "p. 19",
+      "example": "No, it's my cousin.",
+      "exampleCn": "不，这是我的堂妹。"
+    },
+    {
+      "word": "brother",
+      "ipa": "/ˈbrʌðə(r)/",
+      "syllables": [
+        "bro",
+        "ther"
+      ],
+      "meaningSpeak": "兄弟",
+      "meaningFull": "哥；弟",
+      "page": "p. 19",
+      "example": "Is that your brother?",
+      "exampleCn": "那是你弟弟吗？"
+    },
+    {
+      "word": "baby",
+      "ipa": "/ˈbeɪbi/",
+      "syllables": [
+        "ba",
+        "by"
+      ],
+      "meaningSpeak": "婴儿",
+      "meaningFull": "婴儿",
+      "page": "p. 20",
+      "example": "I have a baby sister.",
+      "exampleCn": "我有一个小妹妹。"
+    },
+    {
+      "word": "uncle",
+      "ipa": "/ˈʌŋkl/",
+      "syllables": [
+        "un",
+        "cle"
+      ],
+      "meaningSpeak": "叔叔",
+      "meaningFull": "伯父；叔父；舅父；姑父；姨父",
+      "page": "p. 20",
+      "example": "I have an uncle.",
+      "exampleCn": "我有一位叔叔。"
+    },
+    {
+      "word": "aunt",
+      "ipa": "/ɑːnt/",
+      "syllables": [
+        "aunt"
+      ],
+      "meaningSpeak": "阿姨",
+      "meaningFull": "伯母；婶母；舅母；姑母；姨母",
+      "page": "p. 20",
+      "example": "I have an aunt.",
+      "exampleCn": "我有一位姑姑。"
+    },
+    {
+      "word": "small",
+      "ipa": "/smɔːl/",
+      "syllables": [
+        "small"
+      ],
+      "meaningSpeak": "小的",
+      "meaningFull": "小的",
+      "page": "p. 21",
+      "example": "Some families are small.",
+      "exampleCn": "有些家庭很小。"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# 离线单页大文件与本地临时产物
+PEP三年级英语点读机_手机离线单页版.html
+fox-phone.png
+fox-online-qr.png
+assets/audio/letters_mid/
+tests/screenshots/
+**/__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
