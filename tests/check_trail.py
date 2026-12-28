@@ -152,10 +152,57 @@ def check_phone_fit(browser, url):
     print("PASS phone fit", flush=True)
 
 
+def check_large_text(browser, url):
+    pg = browser.new_page(viewport={"width":320,"height":568}, is_mobile=True, has_touch=True)
+    pg.goto(url)
+    pg.wait_for_selector(".trail-hero")
+    pg.add_style_tag(content="html,body { -webkit-text-size-adjust:150% }")
+
+    def fits():
+        assert pg.evaluate("""() => {
+            const width = document.documentElement.clientWidth;
+            return document.documentElement.scrollWidth === width &&
+              [...document.querySelectorAll('button,select,.trail-art,.fox-choices,.app-tabbar')].every(e => {
+                if (!e.offsetWidth) return true;
+                const box = e.getBoundingClientRect();
+                return box.left >= -1 && box.right <= width + 1 && e.scrollWidth <= e.clientWidth+2;
+              });
+        }"""), pg.locator("body").inner_text()[:120]
+
+    def tap(name):
+        pg.locator(f'[data-do="{name}"]').last.tap()
+        fits()
+
+    fits()
+    tap("trail-map")
+    tap("trail-unit-1")
+    tap("trail-task-1")
+    for _ in range(3):
+        tap("trail-next")
+    tap("home")
+    tap("free")
+    tap("group0")
+    for _ in range(3):
+        tap("next")
+    tap("home")
+    pg.locator('[data-nav="study"]').tap()
+    assert not pg.locator(".unit-tabs").is_visible()
+    pg.select_option("#phone-unit", "pep3a-unit3")
+    fits()
+    pg.locator('[data-nav="practice"]').tap()
+    assert not pg.locator(".quiz-word-strip").is_visible()
+    pg.select_option("#phone-word", index=6)
+    assert pg.locator(".quiz-card").get_attribute("data-quiz-word") == "rabbit"
+    fits()
+    pg.close()
+    print("PASS large text", flush=True)
+
+
 if __name__ == "__main__":
     with sync_playwright() as p, node_server() as (port, _):
         b = p.chromium.launch()
         check(b, f"http://127.0.0.1:{port}/", False)
         check(b, next(ROOT.glob("PEP*.html")).as_uri(), True)
         check_phone_fit(b, f"http://127.0.0.1:{port}/")
+        check_large_text(b, f"http://127.0.0.1:{port}/")
         b.close()

@@ -101,6 +101,7 @@ class SpellPointReadApp {
   cacheDom() {
     this.dom = {
       unitTabs: document.getElementById('unit-tabs'),
+      phoneUnit: document.getElementById('phone-unit'),
       unitHeaderBadge: document.getElementById('unit-badge'),
       unitTitle: document.getElementById('unit-title'),
       unitSubtitle: document.getElementById('unit-subtitle'),
@@ -139,6 +140,7 @@ class SpellPointReadApp {
 
     this.dom.btnModeStudy.addEventListener('click', () => this.switchViewMode('study'));
     this.dom.btnModePractice.addEventListener('click', () => this.switchViewMode('practice'));
+    this.dom.phoneUnit.addEventListener('change', e => this.selectUnit(e.target.value));
 
     this.dom.btnDisclosure.addEventListener('click', () => {
       this.disclosureMode = this.disclosureMode === 'delayed' ? 'always' : 'delayed';
@@ -166,7 +168,11 @@ class SpellPointReadApp {
 
   renderUnitTabs() {
     const frag = document.createDocumentFragment();
+    this.dom.phoneUnit.replaceChildren();
     for (const unit of this.units) {
+      const title = unit.title.split('·')[1]?.trim() || unit.title;
+      const number = unit.badge.match(/^Unit (\d+)$/)?.[1];
+      this.dom.phoneUnit.add(new Option(number ? `${number} · ${title}` : unit.badge, unit.unitId));
       const btn = document.createElement('button');
       btn.type = 'button';
       btn.className = 'unit-tab';
@@ -196,6 +202,7 @@ class SpellPointReadApp {
     }
 
     this.currentUnit = found;
+    this.dom.phoneUnit.value = found.unitId;
     document.documentElement.style.setProperty('--active-theme', found.theme || '#2563EB');
 
     for (const tab of this.dom.unitTabs.querySelectorAll('.unit-tab')) {
@@ -620,6 +627,10 @@ class SpellPointReadApp {
           </div>
         </div>
 
+        <label class="phone-picker">
+          <span>选单词</span>
+          <select id="phone-word" aria-label="选单词"></select>
+        </label>
         <div class="quiz-word-strip">${wordPillsHtml}</div>
 
         <div class="quiz-prompt-area">
@@ -667,12 +678,19 @@ class SpellPointReadApp {
       });
     });
 
+    const selectWord = idx => {
+      this.practice.selectWordByIndex(idx);
+      this.renderPracticeStage();
+      this.practice.playPromptAudio();
+    };
+    const wordPicker = this.dom.practiceStage.querySelector('#phone-word');
+    this.practice.words.forEach((item, idx) => {
+      const text = `${idx + 1}. ${item.meaningSpeak}${solved.has(item.id) ? '　✓' : ''}`;
+      wordPicker.add(new Option(text, String(idx), false, idx === this.practice.currentIndex));
+    });
+    wordPicker.addEventListener('change', () => selectWord(wordPicker.selectedIndex));
     this.dom.practiceStage.querySelectorAll('[data-quiz-idx]').forEach((chip) => {
-      chip.addEventListener('click', () => {
-        this.practice.selectWordByIndex(Number(chip.dataset.quizIdx));
-        this.renderPracticeStage();
-        this.practice.playPromptAudio();
-      });
+      chip.addEventListener('click', () => selectWord(Number(chip.dataset.quizIdx)));
     });
 
     document.getElementById('btn-quiz-replay')?.addEventListener('click', () => {

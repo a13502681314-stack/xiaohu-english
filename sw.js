@@ -1,16 +1,16 @@
-const CACHE_NAME = 'xiaohu-english-v4-phone1';
+const CACHE_NAME = 'xiaohu-english-v5-phone2';
 const AUDIO_CACHE = 'xiaohu-english-audio';
 const CORE_ASSETS = [
   './',
   './index.html',
   './manifest.webmanifest',
-  './css/styles.css?v=phone1',
+  './css/styles.css?v=phone2',
   './js/deck_data.js',
   './js/trail_content.js',
   './js/trail_art.js',
   './js/trail.js?v=phone1',
   './js/coach.js',
-  './js/app.js',
+  './js/app.js?v=phone2',
   './js/audio_engine.js',
   './js/sequencer_fsm.js',
   './js/practice_engine.js',

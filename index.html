@@ -11,7 +11,7 @@
   <link rel="manifest" href="manifest.webmanifest" />
   <link rel="icon" type="image/png" href="assets/icons/icon-192.png" />
   <link rel="apple-touch-icon" href="assets/icons/icon-192.png" />
-  <link rel="stylesheet" href="css/styles.css?v=phone1" />
+  <link rel="stylesheet" href="css/styles.css?v=phone2" />
   <script>
     // 有些安卓浏览器在桌面模式下会忽略 viewport，给手机分配约 980px 的布局宽度。
     // 只根据布局视口计算，不监听手势缩放产生的 visualViewport 变化。
@@ -85,7 +85,10 @@
         </div>
       </div>
 
-      <!-- 单元胶囊横栏 -->
+      <label class="phone-picker">
+        <span>选单元</span>
+        <select id="phone-unit" aria-label="选单元"></select>
+      </label>
       <nav class="unit-tabs" id="unit-tabs" aria-label="教材单元列表"></nav>
     </div>
   </header>
@@ -109,19 +112,19 @@
   <nav class="app-tabbar" id="app-tabbar" aria-label="主导航">
     <button type="button" class="app-tab is-active" data-nav="coach" id="go-coach">
       <span class="app-tab__icon" aria-hidden="true">🦊</span>
-      <span class="app-tab__label">小狐陪练</span>
+      <span class="app-tab__label"><span>小狐</span>陪练</span>
     </button>
     <button type="button" class="app-tab" data-nav="study">
       <span class="app-tab__icon" aria-hidden="true">📖</span>
-      <span class="app-tab__label">课本点读</span>
+      <span class="app-tab__label"><span>课本</span>点读</span>
     </button>
     <button type="button" class="app-tab" data-nav="practice">
       <span class="app-tab__icon" aria-hidden="true">✏️</span>
-      <span class="app-tab__label">拼写闯关</span>
+      <span class="app-tab__label"><span>拼写</span>闯关</span>
     </button>
     <button type="button" class="app-tab" data-nav="parent">
       <span class="app-tab__icon" aria-hidden="true">📊</span>
-      <span class="app-tab__label">家长报告</span>
+      <span class="app-tab__label">家长<span>报告</span></span>
     </button>
   </nav>
 
@@ -162,6 +165,6 @@
   <script src="js/trail_art.js"></script>
   <script src="js/trail.js?v=phone1"></script>
   <script src="js/coach.js"></script>
-  <script type="module" src="js/app.js"></script>
+  <script type="module" src="js/app.js?v=phone2"></script>
 </body>
 </html>

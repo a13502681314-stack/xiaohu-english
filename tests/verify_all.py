@@ -103,7 +103,10 @@ def card(page: Page, word: str) -> dict:
 
 def select_starter(page: Page) -> None:
     # 这些用例以 one 和 afternoon 为样本，正式首页已改为课内第一单元。
-    page.locator('[data-unit-id="starter-showcase"].unit-tab').click()
+    if page.is_visible("#phone-unit"):
+        page.select_option("#phone-unit", "starter-showcase")
+    else:
+        page.locator('[data-unit-id="starter-showcase"].unit-tab').click()
 
 
 def play_card(page: Page, word: str) -> None:
@@ -303,7 +306,7 @@ def check_phone_layout() -> str:
             quiz_at = page.evaluate("() => scrollY")
             page.tap('[data-nav="study"]')
             back = page.evaluate("() => scrollY")
-            page.locator(".unit-tab").nth(2).tap()
+            page.select_option("#phone-unit", "pep3a-unit3")
             unit_at = page.evaluate("() => scrollY")
             verify((quiz_at, back, unit_at) == (0, before, 0), f"页面停的位置不对：{before} -> 闯关 {quiz_at} -> 回来 {back} -> 换单元 {unit_at}")
             # 滑到底再点连播，第一张卡要滚到顶栏下面的可见处

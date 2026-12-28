@@ -109,7 +109,7 @@ button:focus-visible, a:focus-visible {
   border-top: 1.5px solid var(--line-border);
   padding: 6px 10px calc(8px + env(safe-area-inset-bottom));
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 6px;
   box-shadow: 0 -6px 24px rgba(120, 90, 40, 0.08);
 }
@@ -125,6 +125,7 @@ button:focus-visible, a:focus-visible {
 }
 
 .app-tab {
+  min-width: 0;
   border: none;
   background: transparent;
   border-radius: 14px;
@@ -264,7 +265,8 @@ button:focus-visible, a:focus-visible {
   .trail-stage .fox-listen-btn { font-size:18px; min-height:50px; }
   .trail-stage h1[lang] { font-size:clamp(32px,10cqw,46px); }
   .trail-stage .trail-art { font-size:min(49cqw,26cqh,214px); }
-  .trail-pictures[data-count="2"] span { font-size:min(32cqw,20cqh,150px); }
+  .trail-pictures[data-count="2"] span { font-size:min(26cqw,18cqh,130px); }
+  .trail-pictures[data-count="2"] span:has(svg) { font-size:min(32cqw,20cqh,150px); }
   #coach { padding-inline:12px; }
   .trail-intro { padding:12px 15px 18px; }
   .trail-intro p { margin-bottom:12px; }
@@ -664,12 +666,14 @@ button:focus-visible, a:focus-visible {
 
 .fox-choices {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 14px;
   margin: 8px 0 16px;
 }
 
 .fox-choice {
+  min-width: 0;
+  padding-inline: 0;
   position: relative;
   min-height: 152px;
   border-radius: 24px;
@@ -772,7 +776,7 @@ button:focus-visible, a:focus-visible {
 @container viewport (max-width:640px) {
   .fox-topic-grid { grid-template-columns:1fr; gap:12px; }
   .fox-topic-card { flex-direction:row; align-items:center; padding:10px; gap:12px; }
-  .fox-topic-card__icons { flex:0 0 54%; font-size:min(12.5cqw,50px); }
+  .fox-topic-card__icons { flex:0 0 54%; font-size:min(10cqw,46px); }
   .fox-topic-card__meta strong { font-size:16px; }
   .fox-topic-card__meta span { font-size:14px; }
   .fox-hero-card { padding:16px 12px 20px; }
@@ -1921,7 +1925,7 @@ button:focus-visible, a:focus-visible {
   .control-cluster { flex:none; flex-wrap:nowrap; }
   .brand-caption { gap:4px; }
   .brand-block { gap:5px; }
-  .app-tab__label { white-space:nowrap; }
+  .app-tab__label { white-space:normal; text-wrap:balance; }
   .brand-mark { width: 32px; height: 32px; font-size: 17px; }
   .brand-title { font-size: 15px; }
 
@@ -1984,4 +1988,87 @@ button:focus-visible, a:focus-visible {
   .label-short { display:inline; }
   .cards-grid { grid-template-columns:minmax(0,1fr); }
   .syllable-tray__tiles { flex-wrap:wrap; justify-content:center; }
+}
+
+/* 手机以原生纵向菜单切换，长单元和词库不再占用横向滚动带。 */
+.phone-picker {
+  display:none;
+  width:100%;
+  min-width:0;
+  align-items:center;
+  gap:10px;
+  color:#89411b;
+  font-size:15px;
+  font-weight:800;
+}
+.phone-picker span { flex:none; }
+.phone-picker select {
+  min-width:0;
+  flex:1 1 0;
+  width:0;
+  min-height:44px;
+  border:1.5px solid #e0cfb3;
+  border-radius:13px;
+  background:#fffdf8;
+  color:#35281b;
+  font:inherit;
+  font-size:16px;
+  padding:5px 8px;
+}
+/* 对图片单独约束字号，保留正文、题目和按钮的系统大字设置。 */
+.trail-art, .trail-preview span, .trail-pictures span, .pic,
+.fox-topic-card__icons, .fox-topic-card__icons span, .app-tab__icon, .trail-link span {
+  -webkit-text-size-adjust:100%;
+  text-size-adjust:100%;
+}
+#coach, .workspace, .top-console, .app-tabbar { overflow-wrap:anywhere; }
+.fox-brand, .fox-brand__name, .fox-preview-chip, .fox-preview-chip__word,
+.fox-log-row__left, .word-card, .word-card__meta, .quiz-card, .trail-art,
+.trail-pictures b, .trail-level, .fox-topic-card { min-width:0; }
+.trail-art, .trail-art svg, .trail-pictures span, .trail-pictures svg,
+.fox-preview-chip__word, .fox-choice__art { max-width:100%; }
+.fox-log-row, .quiz-score, .quiz-nav-btns { flex-wrap:wrap; }
+.trail-pictures[data-count="3"] b { min-width:0; width:4em; }
+.trail-option { overflow-wrap:anywhere; }
+.trail-art { grid-template-columns:minmax(0,1fr); }
+.fox-preview-chip__word { text-align:center; }
+.fox-topic-card__icons { flex-wrap:wrap; }
+:root[data-phone-fit] :is(.unit-tabs,.quiz-word-strip) { display:none; }
+:root[data-phone-fit] .phone-picker { display:flex; }
+@media (max-width:1024px), (any-pointer:coarse) {
+  .unit-tabs, .quiz-word-strip { display:none; }
+  .phone-picker { display:flex; }
+  .control-cluster { max-width:100%; }
+  .brand-row { flex-wrap:wrap; gap:6px; }
+  .brand-block { flex:1 1 100px; }
+  .app-tab { padding-inline:0; }
+  .app-tabbar { gap:2px; padding-inline:4px; }
+  .app-tab__label { text-wrap:balance; }
+  .tiles-row, .syllable-tray, .syllable-tray__tiles { min-width:0; max-width:100%; flex-wrap:wrap; }
+  .quiz-prompt-area { flex-wrap:wrap; }
+  .quiz-nav-btns button { min-width:0; padding:0 6px; }
+  .quiz-slot { padding:0; }
+}
+@container viewport (max-width:640px) {
+  .brand-title, .unit-badge-pill { display:none; }
+  .brand-block { flex-basis:85px; }
+  .app-tab__label span { display:none; }
+  .app-tab__label { font-size:15px; }
+  .fox-exit-btn { flex:none; padding-inline:9px; }
+  .fox-header { gap:6px; }
+  .fox-star-pill { padding-inline:6px; }
+  .word-card__actions { flex:none; }
+  .word-card__meta { min-width:0; }
+}
+@container viewport (max-width:350px) {
+  .brand-mark { display:none; }
+  .fox-brand { gap:4px; }
+  .fox-brand__name { font-size:16px; }
+  .fox-star-pill { font-size:12px; }
+  .trail-home .trail-scene { max-height:23cqh; display:grid; align-content:center; }
+  .trail-home .trail-intro { padding:10px 12px 14px; }
+  .trail-home h1 { font-size:25px; margin:3px 0; }
+  .trail-home p { font-size:16px; line-height:1.35; }
+  .trail-home .fox-primary-btn { font-size:19px; min-height:52px; }
+  .quiz-word-chip, .quiz-nav-btns button { font-size:14px; }
 }
