@@ -11,7 +11,31 @@
   <link rel="manifest" href="manifest.webmanifest" />
   <link rel="icon" type="image/png" href="assets/icons/icon-192.png" />
   <link rel="apple-touch-icon" href="assets/icons/icon-192.png" />
-  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/styles.css?v=phone1" />
+  <script>
+    // 有些安卓浏览器在桌面模式下会忽略 viewport，给手机分配约 980px 的布局宽度。
+    // 只根据布局视口计算，不监听手势缩放产生的 visualViewport 变化。
+    (() => {
+      const root = document.documentElement;
+      const forcePhone = new URLSearchParams(location.search).get('phone') === '1';
+      const touch = navigator.maxTouchPoints > 0 || matchMedia('(pointer: coarse)').matches;
+      function fit() {
+        const width = root.clientWidth;
+        if (!width) return;
+        const portrait = root.clientHeight >= width;
+        const smallScreen = screen.width >= 300 && screen.width <= 540;
+        const wide = width > 540 && portrait && (forcePhone || (touch &&
+          (smallScreen && width > screen.width * 1.25 || root.clientHeight / width >= 1.52)));
+        const target = smallScreen ? screen.width : Math.max(390, Math.min(480, Math.ceil(630 * width / root.clientHeight)));
+        root.style.zoom = wide ? String(width / target) : '';
+        root.toggleAttribute('data-phone-fit', wide);
+      }
+      fit();
+      addEventListener('DOMContentLoaded', fit);
+      addEventListener('resize', fit);
+      addEventListener('pageshow', fit);
+    })();
+  </script>
 </head>
 <body data-disclosure-mode="delayed" data-view-mode="study">
   <!-- 小狐陪练主视图 -->
@@ -136,7 +160,7 @@
   <script src="js/deck_data.js"></script>
   <script src="js/trail_content.js"></script>
   <script src="js/trail_art.js"></script>
-  <script src="js/trail.js"></script>
+  <script src="js/trail.js?v=phone1"></script>
   <script src="js/coach.js"></script>
   <script type="module" src="js/app.js"></script>
 </body>

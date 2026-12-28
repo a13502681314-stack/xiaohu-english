@@ -34,8 +34,10 @@ def check(browser, url, offline):
         return new Set(entries).size===107 && entries.length===107;
     }""")
     shot("home")
+    tap("trail-map")
     assert page.locator(".trail-cover svg").count() == 6
     assert page.locator(".trail-cover svg").first.bounding_box()["width"] >= 150
+    tap("home")
     nav("parent")
     assert "表现很稳" not in page.inner_text("#coach")
     nav("coach")
@@ -87,6 +89,7 @@ def check(browser, url, offline):
     nav("parent")
     assert "0 / 3" in page.inner_text(".trail-report")
     nav("coach")
+    tap("trail-map")
     tap("trail-unit-2")
     tap("trail-task-5")
     assert page.inner_text("#coach h1") == "me"
@@ -122,9 +125,37 @@ def check(browser, url, offline):
     print("PASS", "offline" if offline else "local", flush=True)
 
 
+def check_phone_fit(browser, url):
+    # 模拟浏览器忽略 viewport，以及桌面模式下屏幕和布局视口都上报 980px。
+    for width, height, touch, forced in [(360,680,True,False),(980,1740,True,False),(980,1400,False,True)]:
+        pg = browser.new_page(viewport={"width":width, "height":height}, is_mobile=True,
+                              has_touch=touch, service_workers="block")
+        if width == 360:
+            source = (ROOT / "index.html").read_text("utf-8").replace('name="viewport"', 'name="ignored"')
+            pg.route(url, lambda route: route.fulfill(content_type="text/html",body=source))
+        pg.goto(url + ("?phone=1" if forced else ""))
+        pg.wait_for_selector(".trail-hero")
+        assert pg.evaluate("""() => {
+            const box = s => document.querySelector(s).getBoundingClientRect();
+            const bar = box('.app-tabbar');
+            return document.documentElement.hasAttribute('data-phone-fit')
+              && box('.trail-hero').width > innerWidth * .90 && bar.width >= innerWidth - 1
+              && box('.trail-shortcuts').bottom < bar.top && Math.abs(bar.bottom - innerHeight) < 2;
+        }"""), width
+        pg.locator('[data-nav="study"]').click()
+        assert pg.evaluate("""() => {
+            const cards = document.querySelectorAll('.word-card');
+            return cards[1].getBoundingClientRect().top > cards[0].getBoundingClientRect().bottom
+              && document.documentElement.scrollWidth <= innerWidth;
+        }""")
+        pg.close()
+    print("PASS phone fit", flush=True)
+
+
 if __name__ == "__main__":
     with sync_playwright() as p, node_server() as (port, _):
         b = p.chromium.launch()
         check(b, f"http://127.0.0.1:{port}/", False)
         check(b, next(ROOT.glob("PEP*.html")).as_uri(), True)
+        check_phone_fit(b, f"http://127.0.0.1:{port}/")
         b.close()

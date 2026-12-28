@@ -1,13 +1,14 @@
-const CACHE_NAME = 'xiaohu-english-v3';
+const CACHE_NAME = 'xiaohu-english-v4-phone1';
+const AUDIO_CACHE = 'xiaohu-english-audio';
 const CORE_ASSETS = [
   './',
   './index.html',
   './manifest.webmanifest',
-  './css/styles.css',
+  './css/styles.css?v=phone1',
   './js/deck_data.js',
   './js/trail_content.js',
   './js/trail_art.js',
-  './js/trail.js',
+  './js/trail.js?v=phone1',
   './js/coach.js',
   './js/app.js',
   './js/audio_engine.js',
@@ -20,16 +21,27 @@ const CORE_ASSETS = [
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME)
-      .then((cache) => cache.addAll(CORE_ASSETS))
+      .then((cache) => cache.addAll(CORE_ASSETS.map(path => new Request(path, {cache:'reload'}))))
       .then(() => self.skipWaiting())
-      .catch(() => self.skipWaiting())
   );
 });
 
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k.startsWith('xiaohu-english-') && k !== CACHE_NAME).map((k) => caches.delete(k))))
+      .then(async keys => {
+        const audio = await caches.open(AUDIO_CACHE);
+        for (const name of keys) {
+          if (!name.startsWith('xiaohu-english-') || [CACHE_NAME,AUDIO_CACHE].includes(name)) continue;
+          const old = await caches.open(name);
+          for (const req of await old.keys()) {
+            if (new URL(req.url).pathname.includes('/assets/audio/')) {
+              await audio.put(req, await old.match(req));
+            }
+          }
+          await caches.delete(name);
+        }
+      })
       .then(() => self.clients.claim())
   );
 });
@@ -42,7 +54,7 @@ self.addEventListener('fetch', (event) => {
 
   if (url.pathname.includes('/assets/audio/')) {
     event.respondWith(
-      caches.open(CACHE_NAME).then((cache) =>
+      caches.open(AUDIO_CACHE).then((cache) =>
         cache.match(req).then((cached) => {
           if (cached) return cached;
           return fetch(req).then((resp) => {
@@ -56,7 +68,7 @@ self.addEventListener('fetch', (event) => {
   }
 
   event.respondWith(
-    fetch(req)
+    fetch(req, {cache:'no-cache'})
       .then((resp) => {
         if (resp.ok) {
           const copy = resp.clone();
@@ -64,6 +76,6 @@ self.addEventListener('fetch', (event) => {
         }
         return resp;
       })
-      .catch(() => caches.match(req))
+      .catch(async () => (await caches.match(req)) || (req.mode === 'navigate' ? caches.match('./') : Response.error()))
   );
 });

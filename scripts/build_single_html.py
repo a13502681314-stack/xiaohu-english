@@ -5,6 +5,7 @@ build_assets.py 结束时会自动运行；只改了页面或样式时，单独�
 """
 import base64
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -49,6 +50,7 @@ def render() -> str:
     app_js = strip_esm((ROOT / "js" / "app.js").read_text(encoding="utf-8"))
 
     html = (ROOT / "index.html").read_text(encoding="utf-8")
+    html = re.sub(r'((?:css|js)/[\w.]+)\?v=[\w.-]+', r'\1', html)
     coach = ""
     for name in ("trail_content", "trail_art", "trail", "coach"):
         coach += (ROOT / f"js/{name}.js").read_text(encoding="utf-8") + "\n"

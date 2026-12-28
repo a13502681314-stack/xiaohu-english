@@ -90,8 +90,29 @@ window.createFoxTrail = function ({ root, day, frame, button, clip, audio, sente
     const heading = review.length ? '听一听，还记得吗？' : next ? task.title : '再玩一关吧';
     const tip = review.length ? `先听 ${review.length} 个学过的词。想不起来，小狐来帮忙。` :
       !next ? '六个单元都练过了！今天可以挑一关重玩。' :
-      task.index === 0 ? '听口令，指眼睛、找耳朵、举起手！' :
+      task.index === 0 ? '听口令，指眼睛、找耳朵、举手！' :
       `第 ${task.unit} 单元 · ${task.words.filter(w => !seen.has(w.id)).map(w => w.cn).join('、')}`;
+    const preview = !review.length && next && task.words.every(w=>picture(w))
+      ? `<div class="trail-preview" aria-hidden="true">${task.words.map(w=>`<span>${picture(w)}</span>`).join('')}</div>`
+      : '';
+    draw(`<div class="trail-home">
+      <section class="trail-hero">
+        <div class="trail-scene">${window.FOX_SCENE}</div>
+        <div class="trail-intro"><span class="trail-badge">${done ? '今天完成啦，想停就停' : review.length ? '老朋友集合' : next ? '第 '+(task.index+1)+' 关 · '+names[task.unit-1] : '自由复习'}</span>
+        <h1 tabindex="-1">${heading}</h1><p>${tip}</p>
+        ${preview}
+        ${primary('trail-start', done ? '再玩一小关　→' : '和小狐出发　→')}</div>
+      </section>
+      <div class="trail-shortcuts">
+        ${button('trail-map','<span aria-hidden="true">🗺️</span> 选单元','trail-link')}
+        ${button('free','<span aria-hidden="true">🎈</span> 自由玩','trail-link')}
+      </div>
+      ${install}
+    </div>`, {tag:'小狐英语', showTabbar:true});
+  }
+  function showMap() {
+    setScreen('map');
+    const seen = history(), next = all.find(w => !seen.has(w.id));
     const map = names.map((name,i) => {
       const items = all.filter(w => w.unit === i + 1);
       const count = items.filter(w => seen.has(w.id)).length;
@@ -99,14 +120,7 @@ window.createFoxTrail = function ({ root, day, frame, button, clip, audio, sente
           <span class="trail-cover" aria-hidden="true">${window.FOX_MAP_ART?.[i] || icons[i]}</span>
           <div>U${i+1} · ${name}<small>练过 ${count} / ${items.length}</small></div></button>`;
     }).join('');
-    draw(`<section class="trail-hero">
-        <div class="trail-scene">${window.FOX_SCENE}</div>
-        <div class="trail-intro"><span class="trail-badge">${done ? '今天完成啦，想停就停' : review.length ? '老朋友集合' : next ? '第 '+(task.index+1)+' 关 · '+names[task.unit-1] : '自由复习'}</span>
-        <h1 tabindex="-1">${heading}</h1><p>${tip}</p>
-        ${primary('trail-start', done ? '再玩一小关　→' : '和小狐出发　→')}</div></section>
-        ${install}
-        <div class="trail-row"><h2>我的冒险地图</h2>${button('free','自由玩　›','trail-link')}</div>
-        <div class="trail-grid">${map}</div>`, {tag:'小狐英语', showTabbar:true});
+    draw(`<div class="trail-grid">${map}</div>`, {tag:'我的冒险地图'});
   }
   function selectUnit(unit) {
     setScreen('map');
@@ -304,6 +318,7 @@ window.createFoxTrail = function ({ root, day, frame, button, clip, audio, sente
 
   function handle(id) {
     if (id === 'trail-start') start();
+    else if (id === 'trail-map') showMap();
     else if (id === 'trail-next') advance();
     else if (id === 'trail-play') sound(current.w.path, current.type==='listen' && !current.recorded);
     else if (id === 'trail-help') answer(null);
