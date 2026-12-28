@@ -117,3 +117,134 @@ window.FOX_SCENE = `
   <use href="#trail-spark" transform="translate(227 103)"/>
   <use href="#trail-spark" transform="translate(77 57) scale(.75)"/>
 </svg>`;
+
+// 六个单元的风景卡片，各图可独立内联。
+window.FOX_MAP_ART = (() => {
+  const star = (x, y, scale = 1) => `<path fill="#fffde5" transform="translate(${x} ${y}) scale(${scale})" d="M0-7Q1-1 6 0 1 1 0 7-1 1-6 0-1-1 0-7Z"/>`;
+  const eyes = (x, y, d, color = '#42261c') => [x - d, x + d].map(a =>
+    `<ellipse cx="${a}" cy="${y}" rx="3.5" ry="4.6" fill="${color}"/><circle cx="${a + 1}" cy="${y - 1.5}" r="1.35" fill="white"/>`).join('');
+  const sky = [
+    ['#55cde8','#baf6eb','#7ae0c4','#37bf95'],
+    ['#ffc172','#fff3b7','#afdf76','#68bf65'],
+    ['#54cba5','#defaaa','#8cde68','#34ad70'],
+    ['#ff9a9e','#ffe3a8','#c3dc70','#78be66'],
+    ['#79beff','#def9ff','#b3b0fe','#807fe6'],
+    ['#bc98ee','#ffdfed','#fb9eb5','#ee83a0'],
+  ];
+  const art = [
+    `<g transform="translate(-7 0)">
+      <path d="M52 91Q53 59 78 60T104 91Z" fill="#f76c1c" stroke="#c85421" stroke-width="1.7"/>
+      <path d="M66 85Q66 65 80 64T96 85Z" fill="#fff8e8"/>
+      <path d="M95 71Q116 68 119 49L132 53Q129 78 104 86Z" fill="#ff9428" stroke="#d6571c" stroke-width="1.7"/>
+      <g transform="rotate(19 126 49)">
+        <path d="M118 57C108 49 113 42 117 44 115 36 124 36 124 39 130 32 133 39 132 42 142 39 138 54 133 57Z" fill="#70392c"/>
+        <circle cx="126" cy="49" r="4" fill="#ffb58e"/>
+        <path d="M139 35l4-5m-2 11 7-2" stroke="#fff" stroke-width="2.7"/>
+      </g>
+      <path d="M52 58L49 75Q77 87 106 69L105 56Z" fill="#128b89"/>
+      <path d="M46 55Q19 45 18 59L26 58 23 67 48 64" fill="#12b9ac"/>
+      <circle cx="83" cy="77" r="4.5" fill="#ffcd47" stroke="#e49226"/>
+      <g transform="rotate(-6 74 39)">
+        <path d="M40 38Q34 16 40 6Q42 2 61 18Q75 13 89 18Q108 3 110 8Q116 20 108 38L115 48 110 49 113 54Q97 73 75 72T35 52L40 49 34 46Z" fill="#ff8b25" stroke="#ce541d" stroke-width="2"/>
+        <path d="M44 29Q40 21 43 13L55 22ZM96 23 107 14Q109 23 104 31Z" fill="#bf4823"/>
+        <path d="M46 28 44 19 51 24ZM99 24 105 19 104 28Z" fill="#ffac8e"/>
+        <path d="M48 33Q71 13 100 32Q81 6 48 33" fill="#ffad38"/>
+        <path d="M36 46Q54 42 76 56 93 44 113 48L108 49 112 54Q75 91 37 52L42 49Z" fill="#fff8e6"/>
+        ${eyes(76,41,15)}
+        <path d="M57 34q3-3 6-2m25 0q3-1 6 2" stroke="#af4c24" stroke-width="2" fill="none"/>
+        <path d="M71 51Q76 48 81 51 76 59 71 51M69 57Q76 60 83 57 76 72 69 57" fill="#41271c"/>
+        <path d="M73 61Q76 59 79 61 76 65 73 61" fill="#ff9186"/>
+        <ellipse cx="51" cy="50" rx="5" ry="2.5" fill="#ff997c"/><ellipse cx="101" cy="51" rx="5" ry="2.5" fill="#ff997c"/>
+      </g>
+    </g>`,
+    `<path d="M19 76V51M136 76V48" stroke="#9d623a" stroke-width="5"/>
+    <path d="M17 16Q11 20 4 44C-2 67 39 66 34 44Q26 12 17 16" fill="#5bb867"/>
+    <path d="M127 53Q119 36 137 24Q151 20 155 46T127 53" fill="#399b57"/>
+    <path d="M14 28 10 39M134 32l-4 9" stroke="#a7e24e" stroke-width="4"/>
+    <ellipse cx="78" cy="76" rx="62" ry="6" fill="#429b54"/>
+    <path d="M39 42H124V74H39Z" fill="#ffe2a4" stroke="#bb6638" stroke-width="1.6"/>
+    <path d="M40 39H123V51H40Z" fill="#ffc769"/>
+    <path d="M105 30V11h13v24" fill="#bf5343"/>
+    <rect x="102" y="8" width="19" height="5" rx="2" fill="#f7784d"/>
+    <path d="M78 18H116L134 42H77Z" fill="#dc393a" stroke="#ad3831" stroke-width="2"/>
+    <path d="M95 24h22M103 32h20" stroke="#ff7852" stroke-width="3"/>
+    <path d="M37 74V40L69 10 101 40V74Z" fill="#fff5cd" stroke="#d48b46" stroke-width="1.5"/>
+    <path d="M32 42 69 9 106 42" stroke="#a73430" stroke-width="10" fill="none"/>
+    <path d="M32 40 69 7 106 40" stroke="#fa5145" stroke-width="8" fill="none"/>
+    <path d="M37 34 68 6" stroke="#ff9870" stroke-width="2.5"/>
+    <circle cx="69" cy="32" r="7" fill="#5fcada" stroke="#b46739" stroke-width="3"/>
+    <path d="M58 74V56C58 40 80 40 80 56V74Z" fill="#19ae9d" stroke="#1d8079" stroke-width="2"/>
+    <circle cx="74" cy="61" r="2" fill="#ffdd4b"/>
+    <path d="M106 53h13v12h-13Z" fill="#5fcada" stroke="white" stroke-width="2.5"/>
+    <path d="M55 85 62 74H78L88 85Z" fill="#ffda88"/>
+    <path d="M11 79Q12 67 25 70 40 54 51 73L52 79ZM93 79Q94 68 104 71 116 59 127 71 139 67 142 79Z" fill="#86d54a"/>
+    <path d="M26 74h1m10-5h1m74 5h1m8-5h1" stroke="#fff6bb" stroke-width="4"/>`,
+    `<g stroke="#218c5d" stroke-width="6"><path d="M18 87 31-4M138 85 126-5M157 74 149 1"/></g>
+    <g fill="#218e63"><path d="M24 32Q17 7 0 10 6 28 24 32M24 40Q21 11 52 2 42 27 24 40M132 30Q136 2 151 4 151 21 132 30M130 29Q122 5 99 5 109 26 130 29"/></g>
+    <path d="M40 89Q43 59 80 56T120 89" fill="#213241"/>
+    <circle cx="49" cy="24" r="15" fill="#253744"/><circle cx="111" cy="24" r="15" fill="#253744"/>
+    <ellipse cx="80" cy="45" rx="44" ry="34" fill="#e7ece6" stroke="#283f47" stroke-width="1.6"/>
+    <ellipse cx="80" cy="43" rx="43" ry="31" fill="#fffdf3"/>
+    <ellipse cx="61" cy="43" rx="11" ry="14" transform="rotate(34 61 43)" fill="#2f3e4b"/>
+    <ellipse cx="99" cy="43" rx="11" ry="14" transform="rotate(-34 99 43)" fill="#2f3e4b"/>
+    ${eyes(80,42,17,'#101b2b')}
+    <ellipse cx="80" cy="54" rx="5" ry="3.5" fill="#213241"/>
+    <path d="M73 59Q76 63 80 59Q84 63 87 59" fill="none" stroke="#213241" stroke-width="2"/>
+    <ellipse cx="51" cy="56" rx="5" ry="2.8" fill="#ffad9a"/><ellipse cx="109" cy="56" rx="5" ry="2.8" fill="#ffad9a"/>
+    <path d="M46 89 92 63" stroke="#4ba22a" stroke-width="5"/>
+    <path d="M90 65Q106 55 117 64 108 72 90 65M88 65Q79 70 80 82 91 77 88 65" fill="#79c836"/>
+    <ellipse cx="56" cy="80" rx="14" ry="11" fill="#283848"/>
+    <path d="M0 85V52Q20 50 26 74L49 85M160 85V49Q140 52 138 71L115 85" fill="#219966"/>`,
+    `<path d="M80 80V50" stroke="#297f4f" stroke-width="7"/>
+    <path d="M78 78Q44 81 39 54 71 54 78 78M83 78Q89 56 120 55 116 80 83 78" fill="#2a9753"/>
+    <path d="M71 73 53 62M90 73 108 62" stroke="#9ada52" stroke-width="2"/>
+    ${Array.from({length:8},(_,i)=>`<ellipse transform="rotate(${i*45} 80 37)" cx="80" cy="17" rx="11" ry="14" fill="#ed4e52"/>`).join('')}
+    ${Array.from({length:8},(_,i)=>`<ellipse transform="rotate(${i*45} 80 37)" cx="80" cy="16" rx="10" ry="12" fill="#ff735d"/>`).join('')}
+    <circle cx="80" cy="37" r="20" fill="#ffdb41" stroke="#f99a25" stroke-width="2"/>
+    ${eyes(80,35,8)}
+    <path d="M75 43Q80 50 85 43" stroke="#75352a" stroke-width="2" fill="none"/>
+    <g transform="rotate(-19 125 28)">
+      <ellipse cx="123" cy="18" rx="5" ry="8" fill="#fff9e8"/>
+      <ellipse cx="132" cy="20" rx="6" ry="7" fill="#fff9e8"/>
+      <ellipse cx="127" cy="29" rx="11" ry="8" fill="#ffde54" stroke="#623e34" stroke-width="2"/>
+      <path d="M128 23v12m6-10v8" stroke="#60392d" stroke-width="3"/>
+      <circle cx="121" cy="28" r="1.8" fill="#553327"/>
+    </g>
+    <path d="M139 32q16 0 15 17" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="3 5"/>
+    <path d="M17 71V53M32 77V68M136 82V62" stroke="#28774d" stroke-width="3"/>
+    <path d="M13 48h8m-4-4v8m115 5h8m-4-4v8" stroke="white" stroke-width="9"/>
+    <path d="M17 48h.1M136 57h.1M32 64h.1" stroke="#ffc22b" stroke-width="7"/>`,
+    `${['#ff5776','#ff9c37','#ffe247','#65d477','#2eb9e5','#8963de'].map((color,i)=>`<path d="M${20+7*i} 70a${60-7*i} ${60-7*i} 0 0 1 ${120-14*i} 0" fill="none" stroke="${color}" stroke-width="8"/>`).join('')}
+    <path d="M-4 85V70Q-1 55 12 59C14 41 43 39 48 58Q66 54 68 70Q85 69 86 85M81 85Q84 70 98 71Q98 56 113 58C120 33 145 38 148 56Q161 54 164 70V85" fill="#fffdf8"/>
+    <path d="M-3 84Q28 73 50 81Q75 70 88 83Q119 71 140 78Q158 69 164 74V86H-3Z" fill="#e2ecff"/>
+    ${eyes(30,61,8)}${eyes(131,60,8)}
+    <path d="M26 67q4 5 8 0m93-1q4 5 8 0" stroke="#614258" stroke-width="2" fill="none"/>
+    ${star(80,66,1.4)}`,
+    `<ellipse cx="80" cy="76" rx="58" ry="7" fill="#bc5e99"/>
+    <ellipse cx="80" cy="73" rx="58" ry="7" fill="#f4fcff"/>
+    <path d="M34 39H126V67Q126 75 80 75T34 67Z" fill="#f0a144" stroke="#b75e34" stroke-width="1.5"/>
+    <path d="M35 57Q80 68 125 57V63Q80 74 35 63Z" fill="#fff4c5"/>
+    <path d="M32 39C32 25 128 25 128 39V49Q121 60 113 49C112 60 99 61 97 51Q88 59 80 52 71 68 61 52 51 59 46 49 33 58 32 46Z" fill="#fff8e9" stroke="#e48870" stroke-width="1.3"/>
+    <ellipse cx="80" cy="39" rx="44" ry="8" fill="#ffa1ae"/>
+    ${['#36b8ce','#fa5571','#956bdf'].map((color,i)=>`<g transform="translate(${57+i*23} ${i===1?0:4})">
+      <rect x="-4" y="17" width="8" height="22" rx="2" fill="${color}"/>
+      <path d="M-3 24l6-3m-6 10 6-3" stroke="#fff" stroke-width="2"/>
+      <path d="M0 16Q-10 14 0 2 10 14 0 16" fill="#ffb32c" stroke="#ff7e2e" stroke-width="1.3"/>
+      <circle cy="12" r="2.4" fill="#fffacc"/>
+    </g>`).join('')}
+    <path d="M18 38l-5-4m128 10 5-7" stroke="#ffde4a" stroke-width="4"/>
+    <path d="M32 15l-4 5m105 3 6-3" stroke="#f14882" stroke-width="4"/>
+    <path d="M20 57l-4 2m123-3 5 3" stroke="#57d6d4" stroke-width="4"/>`
+  ];
+  return art.map((scene,i) => {
+    const [top,bottom,hill,ground] = sky[i];
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 84" width="100%" style="display:block;height:auto" aria-hidden="true" focusable="false" stroke-linejoin="round" stroke-linecap="round">
+      <defs><linearGradient id="fox-land-${i}" x2="0" y2="1"><stop stop-color="${top}"/><stop offset="1" stop-color="${bottom}"/></linearGradient></defs>
+      <path fill="url(#fox-land-${i})" d="M0 0H160V84H0Z"/>
+      <path fill="#fff" opacity=".72" d="M0 17Q11 11 16 24Q27 24 27 31H0ZM135 36Q135 26 144 27Q148 16 160 20V36Z"/>
+      <path fill="${hill}" d="M0 43Q25 43 60 63T128 54Q150 42 160 47V84H0Z"/>
+      <path fill="${ground}" d="M0 65Q24 52 74 68T160 59V84H0Z"/>
+      ${scene}${star(15,14,.8)}${star(147,13,.67)}
+    </svg>`;
+  });
+})();

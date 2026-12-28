@@ -298,3 +298,38 @@ window.FOX_TRAIL = [
     ],
   },
 ];
+
+// 首课插画在题目、选项和复习区会同时出现，使用独立的内联图形。
+window.FOX_WORD_ART = {
+  eye: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 52Q23 23 50 23T95 52Q77 80 50 80T5 52Z" fill="#fffbf2"/>
+    <path d="M6 52Q25 23 50 23T94 52Q75 32 50 32T6 52Z" fill="#eedacc"/>
+    <circle cx="50" cy="51" r="23" fill="#217e80" stroke="#422c29" stroke-width="3.4"/>
+    <path d="M30 55Q50 70 70 55C65 77 35 77 30 55Z" fill="#72d8ba"/>
+    <circle cx="50" cy="50" r="14" fill="#30252a"/>
+    <circle cx="43" cy="42" r="5.7" fill="#fff"/>
+    <circle cx="56" cy="56" r="2.8" fill="#fff"/>
+    <path d="M5 52Q23 23 50 23T95 52Q77 80 50 80T5 52Z" fill="none" stroke="#49302c" stroke-width="4"/>
+    <path d="M5 52Q23 23 50 23T95 52M24 32Q18 29 16 23M39 24Q34 19 34 14M55 23Q59 17 58 12M71 28Q77 24 78 19" fill="none" stroke="#49302c" stroke-width="5.2"/>
+  </svg>`,
+  ear: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 50C10 28 26 5 51 5C73 5 87 21 83 44C80 62 69 65 64 80C58 102 29 98 29 79Q29 69 23 64" fill="#ffc183"/>
+    <path d="M74 14C90 29 84 53 73 64C67 70 66 76 63 83C56 99 35 98 30 84C43 91 53 85 56 73C59 61 73 56 76 43Q79 26 74 14Z" fill="#f49a66"/>
+    <path d="M31 42C26 26 42 15 56 19C77 23 73 48 58 59Q53 63 51 71C48 79 37 78 38 69C39 63 47 63 45 55Q43 50 36 51Z" fill="#f48865"/>
+    <path d="M52 32C55 42 53 51 45 55Q45 48 34 49C33 40 42 34 52 32Z" fill="#bd5945"/>
+    <g fill="none" stroke="#67382c">
+      <path d="M20 50C10 28 26 5 51 5C73 5 87 21 83 44C80 62 69 65 64 80C58 102 29 98 29 79Q29 69 23 64" stroke-width="4.2"/>
+      <path d="M30 38C30 24 43 16 56 19C77 23 73 48 58 59Q53 63 51 70M35 48Q39 34 54 32M31 51C45 47 50 59 40 65" stroke-width="3.7"/>
+    </g>
+    <path d="M24 33Q27 18 42 13" fill="none" stroke="#ffe4b4" stroke-width="4"/>
+    <ellipse cx="43" cy="82" rx="6" ry="3" fill="#ffac81"/>
+  </svg>`,
+  hand: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 55L25 21C24 11 37 9 39 19L44 43L44 12C44 1 59 1 59 12L59 42L64 19C66 9 79 12 77 22L73 47L80 32C84 23 96 28 92 38L83 65Q80 95 54 95C39 96 30 89 21 75L7 53C2 44 12 38 19 45Z" fill="#ffca8a"/>
+    <path d="M88 29Q94 31 92 38L83 65Q80 95 54 95Q32 96 22 76C39 91 70 91 76 63Z" fill="#f6a36e"/>
+    <path d="M30 55L25 21C24 11 37 9 39 19L44 43L44 12C44 1 59 1 59 12L59 42L64 19C66 9 79 12 77 22L73 47L80 32C84 23 96 28 92 38L83 65Q80 95 54 95C39 96 30 89 21 75L7 53C2 44 12 38 19 45Z" fill="none" stroke="#67382c" stroke-width="4"/>
+    <path d="M30 55Q46 58 47 76M44 54Q54 49 66 54" fill="none" stroke="#bd6547" stroke-width="3.4"/>
+    <path d="M31 20l2 12M50 12v15M69 20l-2 11M12 49l6 8" fill="none" stroke="#ffe9bb" stroke-width="3.5"/>
+    <ellipse cx="62" cy="68" rx="9" ry="6" fill="#ffb07e"/>
+  </svg>`,
+};

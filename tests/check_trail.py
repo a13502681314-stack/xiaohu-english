@@ -34,6 +34,8 @@ def check(browser, url, offline):
         return new Set(entries).size===107 && entries.length===107;
     }""")
     shot("home")
+    assert page.locator(".trail-cover svg").count() == 6
+    assert page.locator(".trail-cover svg").first.bounding_box()["width"] >= 150
     nav("parent")
     assert "表现很稳" not in page.inner_text("#coach")
     nav("coach")
@@ -42,8 +44,10 @@ def check(browser, url, offline):
         assert page.inner_text("#coach h1") == w
         if w == "ear":
             shot("meet")
+            assert page.locator(".trail-art svg").bounding_box()["width"] >= 130
         tap("trail-next")
     shot("listen")
+    assert page.locator(".trail-option svg").first.bounding_box()["width"] >= 96
     for _ in range(3):
         guided()
     for _ in range(3):
@@ -51,6 +55,14 @@ def check(browser, url, offline):
         guided()
     tap("trail-say-1")
     assert "Touch your ear." in page.inner_text("#trail-model")
+    assert page.locator(".trail-option svg").first.bounding_box()["width"] >= 70
+    for width,height in [(320,568),(360,616),(390,720),(412,850),(360,680)]:
+        page.set_viewport_size({"width":width,"height":height})
+        assert page.evaluate("""() => {
+           const action = document.querySelector('[data-do="trail-finish"]');
+           return action.getBoundingClientRect().bottom <= innerHeight &&
+                  document.documentElement.scrollWidth <= innerWidth;
+        }"""), (width,height)
     shot("say")
     tap("trail-finish")
     tap("home")

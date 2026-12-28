@@ -60,7 +60,16 @@ window.createFoxTrail = function ({ root, day, frame, button, clip, audio, sente
   }
   const primary = (action, text) => button(action, text, 'fox-primary-btn');
   const replay = () => button('trail-play', '🔊 再听一遍', 'fox-listen-btn');
-  const art = w => `<b class="trail-art" aria-hidden="true">${w.pic || icons[w.unit-1]}</b>`;
+  const picture = w => window.FOX_WORD_ART?.[w.word] || w.pic;
+  const art = w => `<b class="trail-art" aria-hidden="true">${picture(w) || icons[w.unit-1]}</b>`;
+  function pictureChoices(words, action) {
+    const cards = words.map(w => {
+      const pic = picture(w);
+      return button('trail-'+action+'-'+all.indexOf(w),
+        `${pic ? `<span aria-hidden="true">${pic}</span>` : ''}<b>${w.cn}</b>`, 'trail-option');
+    });
+    return `<div class="trail-options trail-pictures" data-count="${words.length}">${cards.join('')}</div>`;
+  }
   function draw(html, config) {
     frame('', html + (volatile ? '<p>当前浏览器无法保存进度，退出后可能丢失。</p>' : ''), config);
   }
@@ -87,7 +96,8 @@ window.createFoxTrail = function ({ root, day, frame, button, clip, audio, sente
       const items = all.filter(w => w.unit === i + 1);
       const count = items.filter(w => seen.has(w.id)).length;
       return `<button class="trail-tile ${next?.unit === i+1 ? 'here' : ''}" data-do="trail-unit-${i+1}">
-        <span>${icons[i]}</span><div>U${i+1} · ${name}<small>练过 ${count} / ${items.length}</small></div></button>`;
+          <span class="trail-cover" aria-hidden="true">${window.FOX_MAP_ART?.[i] || icons[i]}</span>
+          <div>U${i+1} · ${name}<small>练过 ${count} / ${items.length}</small></div></button>`;
     }).join('');
     draw(`<section class="trail-hero">
         <div class="trail-scene">${window.FOX_SCENE}</div>
@@ -171,7 +181,7 @@ window.createFoxTrail = function ({ root, day, frame, button, clip, audio, sente
       <span class="fox-step-pill">${read ? '看单词 · 找意思' : current.retry ? '换个位置，再来一次' : '听一听 · 找一找'}</span>
       <h1 tabindex="-1">${read ? w.word : '小狐说的是哪个？'}</h1>
       ${read ? '' : replay()}
-      <div class="trail-options">${choices.map(x => button('trail-pick-'+all.indexOf(x), `<span>${x.pic}</span>${x.cn}`, 'trail-option')).join('')}</div>
+      ${pictureChoices(choices,'pick')}
       <p id="trail-note" role="status">${read ? '试试自己认出来吧' : '听完，选一个'}</p>
       <div id="trail-action">${button('trail-help','小狐，帮帮我','fox-help-btn')}</div>
       </section>`,config);
@@ -237,12 +247,15 @@ window.createFoxTrail = function ({ root, day, frame, button, clip, audio, sente
     draw(`<section class="fox-card-stage trail-stage">
       <span class="fox-step-pill fox-step-pill--green">最后一步 · 你来当小老师</span>
       <h1 tabindex="-1">挑一个，教教小狐</h1>
-      <p>先试着说英文，再点图片听示范。</p>
-      <div class="trail-options">${[...practiced].map(w=>button('trail-say-'+all.indexOf(w),`<span>${w.pic}</span>${w.cn}`,'trail-option')).join('')}</div>
+      <p>先试着说英文，再点卡片听示范。</p>
+      ${pictureChoices([...practiced],'say')}
       <p id="trail-model" aria-live="polite">说一个词就可以，也可以只听。</p>
       ${primary('trail-finish','今天玩到这里　★')}</section>`,{tag:'开口试一试',progress:0.9});
   }
   function model(w) {
+    for (const card of root.querySelectorAll('.trail-pictures button')) {
+      card.setAttribute('aria-pressed', String(card.dataset.do === 'trail-say-'+all.indexOf(w)));
+    }
     const line = sentences.find(s => s.w === w.word && s.w !== 'sun');
     const el = root.querySelector('#trail-model');
     el.innerHTML = line ? `<b lang="en">${line.en}</b><br>${line.line}` : `<b lang="en">${w.word}</b> · ${w.cn}`;
